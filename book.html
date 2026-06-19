@@ -178,7 +178,7 @@
     }
 
     .brand-logo {
-      height: 42px;
+      height: 126px;
       width: auto;
       object-fit: contain;
       border-radius: 10px;
@@ -805,7 +805,7 @@
   <nav class="navbar" id="navbar">
     <div class="container navbar-container">
       <a href="index.html" class="logo-container">
-        <img src="icons/logo.png" alt="Rajmala Tours and Travels Logo" class="brand-logo">
+        <img src="icons/Rajmala_logo.png" alt="Rajmala Tours and Travels Logo" class="brand-logo">
       </a>
 
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
@@ -879,6 +879,30 @@
                 <p>From serene luxury hill resorts to cozy local homestays that give you a taste of traditional hospitality.</p>
               </div>
             </div>
+
+            <div class="booking-feature-item">
+              <div class="booking-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <div class="booking-feature-text">
+                <h4>24/7 On-Trip Support</h4>
+                <p>Enjoy complete peace of mind with our round-the-clock emergency support line and dedicated local assistance during your journey.</p>
+              </div>
+            </div>
+
+            <div class="booking-feature-item">
+              <div class="booking-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+              </div>
+              <div class="booking-feature-text">
+                <h4>100% Native Expertise</h4>
+                <p>Designed and managed entirely by Tripura locals who know the best spots, cultural secrets, and hidden viewpoints.</p>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -936,9 +960,19 @@
               </div>
 
               <div class="form-group">
+                <label class="form-label" for="return-date">Preferred Return Date</label>
+                <input class="form-control" type="date" id="return-date">
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
                 <label class="form-label" for="travelers-count">Number of Travelers *</label>
                 <input class="form-control" type="number" id="travelers-count" min="1" required placeholder="1">
                 <span class="form-error-msg">Must be 1 or more</span>
+              </div>
+
+              <div class="form-group">
               </div>
             </div>
 
@@ -960,6 +994,8 @@
                   <option value="hatchback">Hatchback AC (Alto/WagonR - Best for 2)</option>
                   <option value="sedan">Sedan AC (Dzire/Etios - Best for 3-4)</option>
                   <option value="suv" selected>SUV AC (Innova/Ertiga - Best for Hills)</option>
+                  <option value="tempo-traveler">Tempo Traveler (AC - Best for Groups)</option>
+                  <option value="ac-bus">AC Bus (Best for Large Groups)</option>
                 </select>
               </div>
             </div>
@@ -979,7 +1015,7 @@
           </form>
 
           <div class="form-success-alert" id="success-alert">
-            Booking request received! We'll send a customized itinerary proposal within 24 hours.
+            Booking request received! We'll send a customized itinerary proposal at the earliest.
           </div>
         </div>
       </div>
@@ -991,7 +1027,7 @@
       <div class="footer-grid">
         <div>
           <div class="footer-logo">
-            <img src="icons/logo.png" alt="Rajmala Tours and Travels Logo" class="footer-brand-logo">
+            <img src="icons/Rajmala_logo.png" alt="Rajmala Tours and Travels Logo" class="footer-brand-logo">
           </div>
           <p class="footer-tagline">Your trusted local guide to Tripura.</p>
           <a href="https://wa.me/919436489095" class="whatsapp-chat-btn">
@@ -1030,21 +1066,17 @@
           <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
             <input class="newsletter-input" type="email" placeholder="Your email address" required aria-label="Email Address">
             <button class="newsletter-submit-btn" type="submit">Subscribe</button>
-          </form>
-
-          <div class="footer-socials">
-            <a href="https://facebook.com" class="footer-social-btn" aria-label="Facebook">
+          </form>          <div class="footer-socials">
+            <a href="https://www.facebook.com/share/1BE16prMv2/" class="footer-social-btn" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
             </a>
-            <a href="https://instagram.com" class="footer-social-btn" aria-label="Instagram">
-              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            <a href="https://www.instagram.com/rajmala_tours" class="footer-social-btn" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0 3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
             </a>
             <a href="https://wa.me/919436489095" class="footer-social-btn" aria-label="WhatsApp">
               <svg viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
             </a>
-            <a href="https://youtube.com" class="footer-social-btn" aria-label="YouTube">
-              <svg viewBox="0 0 24 24"><path d="M23.498 6.163c-.272-1.022-1.074-1.826-2.099-2.098C19.539 3.5 12 3.5 12 3.5s-7.54 0-9.399.565c-1.025.272-1.827 1.076-2.1 2.098C0 8.024 0 12 0 12s0 3.976.501 5.837c.273 1.022 1.075 1.826 2.1 2.098C4.46 20.5 12 20.5 12 20.5s7.54 0 9.399-.565c1.025-.272 1.827-1.076 2.1-2.098C24 15.976 24 12 24 12s0-3.976-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            </a>
+          </div>
           </div>
         </div>
       </div>
@@ -1192,6 +1224,7 @@
           const serviceSelect = document.getElementById('select-service');
           const serviceVal = serviceSelect.value;
           const travelDateVal = document.getElementById('travel-date').value || 'Not specified';
+          const returnDateVal = document.getElementById('return-date').value || 'Not specified';
           const travelersVal = document.getElementById('travelers-count').value;
           const accommodationSelect = document.getElementById('accommodation');
           const accommodationText = accommodationSelect.options[accommodationSelect.selectedIndex].text;
@@ -1215,6 +1248,7 @@
             phone: phoneVal,
             service: serviceVal,
             travel_date: travelDateVal,
+            return_date: returnDateVal,
             travelers: travelersVal,
             hotel_category: accommodationText,
             private_cab: cabText,

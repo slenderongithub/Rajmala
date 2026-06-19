@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const src = path.join(__dirname, 'icons', 'Logos R.png');
+const src = path.join(__dirname, 'icons', 'Rajmala_logo.png');
 const dest = path.join(__dirname, 'icons', 'logo.png');
 
 try {
