@@ -1,0 +1,4354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajmala Tours & Travels — Your Native Guide to Tripura</title>
+  <meta name="description" content="Authentic tours, handpicked hotels, and private cabs for the beautiful state of Tripura. Based in Agartala.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --color-primary: #0D241C;
+      --color-accent: #C99A45;
+      --color-light-card: #F4EFE6;
+      --color-bg: #FAF8F5;
+      --color-charcoal: #2C3531;
+      --color-white: #FFFFFF;
+      --color-muted: #626C68;
+      --color-shadow: rgba(13, 36, 28, 0.08);
+
+      --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+      --radius: 12px;
+      --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--color-bg);
+      color: var(--color-charcoal);
+      font-family: var(--font-body);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--color-primary);
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    button {
+      font-family: var(--font-body);
+      cursor: pointer;
+      border: none;
+      background: none;
+      transition: var(--transition);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-label {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--color-accent);
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      color: var(--color-muted);
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-in-up.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .divider {
+      width: 100%;
+      line-height: 0;
+      background-color: transparent;
+      fill: var(--color-bg);
+    }
+
+    .divider-light {
+      fill: var(--color-light-card);
+    }
+
+    .divider-primary {
+      fill: var(--color-primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+    }
+
+    .btn-primary:hover {
+      background-color: #f7a24a;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(232, 145, 58, 0.3);
+    }
+
+    .btn-outline-white {
+      border: 2px solid var(--color-white);
+      color: var(--color-white);
+    }
+
+    .btn-outline-white:hover {
+      background-color: var(--color-white);
+      color: var(--color-primary);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-primary {
+      border: 2px solid var(--color-primary);
+      color: var(--color-primary);
+    }
+
+    .btn-outline-primary:hover {
+      background-color: var(--color-primary);
+      color: var(--color-white);
+      transform: translateY(-2px);
+    }
+
+    .navbar {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 92%;
+      max-width: 1120px;
+      height: 80px;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      background: rgba(13, 36, 28, 0.75);
+      backdrop-filter: blur(16px) saturate(180%);
+      -webkit-backdrop-filter: blur(16px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 100px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+      padding: 0 16px;
+    }
+
+    .navbar.scrolled {
+       top: 12px;
+       height: 68px;
+       background: rgba(13, 36, 28, 0.9);
+       border: 1px solid rgba(255, 255, 255, 0.18);
+       box-shadow: 0 12px 40px rgba(13, 36, 28, 0.3);
+     }
+
+    .navbar-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      margin-right: 24px;
+      flex-shrink: 0;
+    }
+
+     .brand-logo {
+       height: 48px;
+       width: auto;
+       object-fit: contain;
+       border-radius: 10px;
+       transition: transform 0.3s ease, height 0.3s ease, box-shadow 0.3s ease, filter 0.4s ease;
+     }
+
+    .brand-logo:hover {
+      transform: scale(1.08);
+    }
+
+    .navbar.scrolled .brand-logo {
+      height: 38px;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .nav-item {
+      position: relative;
+      z-index: 2;
+    }
+
+    .nav-link {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--color-white);
+      opacity: 0.85;
+      padding: 8px 12px;
+      display: inline-block;
+      transition: var(--transition);
+      position: relative;
+      z-index: 2;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      opacity: 1;
+      color: var(--color-accent);
+    }
+
+    .nav-indicator-blob {
+      position: absolute;
+      background: rgba(201, 154, 69, 0.22);
+      border-radius: 30px;
+      z-index: 1;
+      transition: all 0.38s cubic-bezier(0.25, 1, 0.5, 1);
+      pointer-events: none;
+      opacity: 0;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .navbar-cta-btn .btn-primary {
+      padding: 10px 24px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      background-color: var(--color-accent);
+      color: var(--color-primary) !important;
+      border: 2px solid var(--color-primary);
+      box-shadow: 0 4px 12px rgba(13, 36, 28, 0.15);
+    }
+
+    .navbar-cta-btn .btn-primary:hover {
+      background-color: var(--color-primary);
+      color: var(--color-accent) !important;
+      border-color: var(--color-accent);
+      box-shadow: 0 6px 18px rgba(13, 36, 28, 0.25);
+      transform: translateY(-2px);
+    }
+
+    .navbar-cta-btn .btn-primary:focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 30px;
+      height: 21px;
+      z-index: 1001;
+    }
+
+    .nav-toggle span {
+      display: block;
+      height: 3px;
+      width: 100%;
+      background-color: var(--color-white);
+      border-radius: 3px;
+      transition: var(--transition);
+    }
+
+    .nav-toggle.open span:nth-child(1) {
+      transform: translateY(9px) rotate(45deg);
+    }
+
+    .nav-toggle.open span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav-toggle.open span:nth-child(3) {
+      transform: translateY(-9px) rotate(-45deg);
+    }
+
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background-color: var(--color-primary);
+    }
+
+    .hero-bg-wrapper {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 110%;
+      z-index: 1;
+      will-change: transform;
+    }
+
+    .hero-bg-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, rgba(13, 36, 28, 0.7) 0%, rgba(13, 36, 28, 0.35) 50%, rgba(13, 36, 28, 0.9) 100%);
+      z-index: 2;
+    }
+
+    .hero-watermark {
+      position: absolute;
+      top: 45%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 500px;
+      height: 500px;
+      max-width: 90%;
+      opacity: 0.08;
+      z-index: 3;
+      pointer-events: none;
+      fill: var(--color-white);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 4;
+      text-align: center;
+      max-width: 950px;
+      padding: 0 24px;
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-states-strip {
+      margin-top: 45px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      opacity: 0.9;
+    }
+    .state-pill {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-light-card);
+      padding: 8px 18px;
+      border: 1px solid rgba(244, 239, 230, 0.15);
+      border-radius: 30px;
+      background-color: rgba(13, 36, 28, 0.45);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .state-pill:hover {
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      border-color: var(--color-accent);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(201, 154, 69, 0.25);
+    }
+
+    .hero-eyebrow {
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--color-accent);
+      margin-bottom: 24px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-eyebrow::before, .hero-eyebrow::after {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 1px;
+      background-color: var(--color-accent);
+    }
+
+    .hero-title {
+      font-size: 4.8rem;
+      font-family: var(--font-display);
+      color: var(--color-white);
+      margin-bottom: 28px;
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: -1px;
+      text-shadow: 0 2px 10px rgba(13, 36, 28, 0.5);
+    }
+
+    .hero-subtitle {
+      font-size: 1.35rem;
+      color: #F0EDE6;
+      margin-bottom: 48px;
+      font-weight: 400;
+      max-width: 700px;
+      line-height: 1.6;
+      text-shadow: 0 2px 8px rgba(13, 36, 28, 0.4);
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .hero-scroll-down {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 4;
+      color: var(--color-white);
+      opacity: 0.7;
+    }
+
+    .chevron-down {
+      width: 28px;
+      height: 28px;
+      animation: bounce 2s infinite;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+      }
+      40% {
+        transform: translateY(-10px);
+      }
+      60% {
+        transform: translateY(-5px);
+      }
+    }
+
+    .trust-bar {
+      background-color: var(--color-primary);
+      padding: 50px 0;
+      position: relative;
+      z-index: 5;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      text-align: center;
+    }
+
+    .stat-item {
+      color: var(--color-white);
+    }
+
+    .stat-number {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      margin-bottom: 5px;
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      opacity: 0.85;
+      font-weight: 500;
+    }
+
+    .about {
+      padding: 100px 0;
+      background-color: var(--color-bg);
+      position: relative;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .profile-image-container {
+      position: relative;
+      width: 480px;
+      max-width: 100%;
+      aspect-ratio: 1 / 1;
+      margin-bottom: 30px;
+    }
+
+    .profile-image-border {
+      position: absolute;
+      top: -10px;
+      left: -10px;
+      right: -10px;
+      bottom: -10px;
+      border: 3px dashed var(--color-accent);
+      border-radius: 50%;
+      animation: spin 30s linear infinite;
+    }
+
+    @keyframes spin {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes pulse-anim {
+      0% {
+        transform: scale(0.9);
+        opacity: 0.4;
+      }
+      50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+        box-shadow: 0 0 20px rgba(201, 154, 69, 0.4);
+      }
+      100% {
+        transform: scale(0.9);
+        opacity: 0.4;
+      }
+    }
+
+    .profile-image {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 10px 30px var(--color-shadow);
+      background-color: var(--color-light-card);
+    }
+
+    .about-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .badge-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--color-light-card);
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    }
+
+    .about-right .section-label {
+      margin-bottom: 12px;
+    }
+
+    .about-headline {
+      font-size: 2.8rem;
+      margin-bottom: 24px;
+    }
+
+    .about-text p {
+      margin-bottom: 20px;
+      color: #444;
+      font-size: 1.05rem;
+    }
+
+    .pull-quote {
+      position: relative;
+      background-color: var(--color-light-card);
+      border-left: 5px solid var(--color-accent);
+      padding: 24px 30px;
+      margin: 32px 0;
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+
+    .pull-quote-text {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-style: italic;
+      color: var(--color-primary);
+      font-weight: 600;
+      line-height: 1.4;
+      margin-bottom: 0;
+    }
+
+    .about-cta-link {
+      font-weight: 700;
+      color: var(--color-accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.05rem;
+    }
+
+    .about-cta-link:hover {
+      color: var(--color-primary);
+      transform: translateX(5px);
+    }
+
+    .services {
+      padding: 100px 0;
+      background-color: var(--color-light-card);
+      position: relative;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .service-card {
+      background-color: var(--color-white);
+      border-radius: var(--radius);
+      padding: 40px 30px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(27, 58, 45, 0.04);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .service-icon-container {
+      width: 80px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      color: var(--color-primary);
+      background: rgba(27, 58, 45, 0.05);
+      border: 2px solid rgba(27, 58, 45, 0.08);
+      border-radius: 50%;
+      transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+      position: relative;
+    }
+
+    .service-icon {
+      width: 38px;
+      height: 38px;
+      stroke-width: 2.0;
+      transition: all 0.4s ease;
+    }
+
+    .service-title {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .service-desc {
+      font-size: 0.9rem;
+      color: var(--color-muted);
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(27, 58, 45, 0.1);
+    }
+
+    .service-card:hover .service-icon-container {
+      transform: scale(1.1) rotate(15deg);
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: var(--color-accent);
+      box-shadow: 0 10px 25px rgba(27, 58, 45, 0.25);
+    }
+
+    .packages {
+      padding: 100px 0;
+      background-color: var(--color-bg);
+      position: relative;
+    }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .package-card {
+      background-color: var(--color-white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 10px 30px var(--color-shadow);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .package-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(27, 58, 45, 0.15);
+    }
+
+    .package-img-wrapper {
+      position: relative;
+      height: 230px;
+      overflow: hidden;
+      background-color: var(--color-primary);
+    }
+
+    .package-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .package-card:hover .package-img {
+      transform: scale(1.08);
+    }
+
+    .package-badge {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .package-content {
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .package-title {
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .package-highlights {
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    .package-highlight-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+      color: #444;
+    }
+
+    .checkmark-icon {
+      color: var(--color-accent);
+      flex-shrink: 0;
+      width: 16px;
+      height: 16px;
+      stroke-width: 3;
+    }
+
+    .package-price-row {
+      border-top: 1px solid rgba(0,0,0,0.06);
+      padding-top: 20px;
+      margin-bottom: 24px;
+    }
+
+    .package-price-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      letter-spacing: 0.5px;
+    }
+
+    .package-price {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      margin-top: 2px;
+    }
+
+    .package-buttons {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 12px;
+    }
+
+    .package-buttons .btn {
+      padding: 12px 10px;
+      font-size: 0.85rem;
+      border-radius: 30px;
+    }
+
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(27, 58, 45, 0.85);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+      padding: 20px;
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-container {
+      background-color: var(--color-white);
+      width: 100%;
+      max-width: 750px;
+      max-height: 90vh;
+      border-radius: var(--radius);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      overflow-y: auto;
+      position: relative;
+      transform: scale(0.9);
+      transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .modal-overlay.active .modal-container {
+      transform: scale(1);
+    }
+
+    .modal-close-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--color-light-card);
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: 700;
+      transition: var(--transition);
+      z-index: 10;
+    }
+
+    .modal-close-btn:hover {
+      background-color: var(--color-accent);
+      color: var(--color-white);
+      transform: rotate(90deg);
+    }
+
+    .modal-header-img {
+      height: 250px;
+      position: relative;
+      background-color: var(--color-primary);
+    }
+
+    .modal-header-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .modal-header-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(360deg, rgba(27, 58, 45, 0.9) 0%, rgba(27, 58, 45, 0) 100%);
+    }
+
+    .modal-header-title {
+      position: absolute;
+      bottom: 24px;
+      left: 30px;
+      right: 30px;
+      color: var(--color-white);
+      font-size: 2rem;
+    }
+
+    .modal-body {
+      padding: 40px 30px;
+    }
+
+    .modal-section-title {
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+      border-bottom: 2px solid var(--color-light-card);
+      padding-bottom: 8px;
+    }
+
+    .modal-itinerary {
+      margin-bottom: 30px;
+    }
+
+    .itinerary-day {
+      position: relative;
+      padding-left: 30px;
+      margin-bottom: 20px;
+    }
+
+    .itinerary-day::before {
+      content: '';
+      position: absolute;
+      left: 5px;
+      top: 8px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--color-accent);
+    }
+
+    .itinerary-day::after {
+      content: '';
+      position: absolute;
+      left: 9px;
+      top: 22px;
+      bottom: -22px;
+      width: 2px;
+      background-color: var(--color-light-card);
+    }
+
+    .itinerary-day:last-child::after {
+      display: none;
+    }
+
+    .itinerary-title {
+      font-weight: 700;
+      color: var(--color-primary);
+      margin-bottom: 4px;
+    }
+
+    .modal-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      margin-bottom: 35px;
+    }
+
+    .checklist-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+    }
+
+    .checklist-list li svg {
+      width: 14px;
+      height: 14px;
+      stroke-width: 3;
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
+
+    .inclusion-check {
+      color: #2e7d32;
+    }
+
+    .exclusion-check {
+      color: #c62828;
+    }
+
+    .pack-check {
+      color: var(--color-accent);
+    }
+
+    .modal-footer {
+      text-align: center;
+      border-top: 1px solid rgba(0,0,0,0.06);
+      padding-top: 30px;
+    }
+
+    .gallery {
+      padding: 100px 0;
+      background-color: var(--color-light-card);
+      position: relative;
+    }
+
+    .gallery-grid {
+      column-count: 3;
+      column-gap: 20px;
+      width: 100%;
+    }
+
+    .gallery-item {
+      break-inside: avoid;
+      margin-bottom: 20px;
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .gallery-item:hover .gallery-img {
+      transform: scale(1.06);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(180deg, rgba(27, 58, 45, 0) 50%, rgba(27, 58, 45, 0.9) 100%);
+      display: flex;
+      align-items: flex-end;
+      padding: 24px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      z-index: 2;
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-caption {
+      color: var(--color-white);
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .lightbox {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.95);
+      z-index: 3000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .lightbox.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 30px;
+      right: 30px;
+      color: var(--color-white);
+      font-size: 2.5rem;
+      cursor: pointer;
+      z-index: 3010;
+      transition: var(--transition);
+    }
+
+    .lightbox-close:hover {
+      color: var(--color-accent);
+      transform: scale(1.1);
+    }
+
+    .lightbox-content-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 90%;
+      height: 80%;
+      max-width: 1000px;
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    }
+
+    .lightbox-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--color-white);
+      font-size: 3rem;
+      cursor: pointer;
+      z-index: 3010;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+      transition: var(--transition);
+    }
+
+    .lightbox-arrow:hover {
+      color: var(--color-accent);
+      background-color: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+
+    .lightbox-prev {
+      left: -80px;
+    }
+
+    .lightbox-next {
+      right: -80px;
+    }
+
+    .lightbox-caption {
+      color: var(--color-white);
+      margin-top: 20px;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      text-align: center;
+    }
+
+    .testimonials {
+      padding: 100px 0;
+      background-color: var(--color-bg);
+      position: relative;
+    }
+
+    .testimonials-carousel {
+      position: relative;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 20px 50px;
+    }
+
+    .carousel-track-wrapper {
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      padding: 20px 0;
+      margin: -20px 0;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+      width: 500%;
+    }
+
+    .testimonial-card {
+      width: 20%;
+      flex-shrink: 0;
+      background-color: var(--color-white);
+      padding: 50px 40px;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 30px var(--color-shadow);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .quote-svg {
+      width: 48px;
+      height: 48px;
+      fill: var(--color-accent);
+      opacity: 0.3;
+      margin-bottom: 24px;
+    }
+
+    .testimonial-text {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-style: italic;
+      line-height: 1.6;
+      color: var(--color-primary);
+      margin-bottom: 30px;
+    }
+
+    .reviewer-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .reviewer-avatar {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 12px;
+      border: 3px solid var(--color-light-card);
+      background-color: var(--color-light-card);
+    }
+
+    .reviewer-name {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--color-primary);
+    }
+
+    .reviewer-city {
+      font-size: 0.85rem;
+      color: var(--color-muted);
+      margin-bottom: 10px;
+    }
+
+    .star-rating {
+      display: flex;
+      gap: 4px;
+    }
+
+    .star-icon {
+      width: 16px;
+      height: 16px;
+      fill: var(--color-accent);
+    }
+
+    .star-icon.empty {
+      fill: #cbd5e1;
+    }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: var(--color-white);
+      color: var(--color-primary);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+      transition: var(--transition);
+    }
+
+    .carousel-btn:hover {
+      background-color: var(--color-accent);
+      color: var(--color-white);
+    }
+
+    .carousel-btn-prev {
+      left: 15px;
+    }
+
+    .carousel-btn-next {
+      right: 15px;
+    }
+
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 35px;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: rgba(27, 58, 45, 0.2);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .dot.active {
+      background-color: var(--color-accent);
+      width: 24px;
+      border-radius: 10px;
+    }
+
+    .faq {
+      padding: 100px 0;
+      background-color: var(--color-light-card);
+      position: relative;
+    }
+
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background-color: var(--color-white);
+      border-radius: var(--radius);
+      margin-bottom: 16px;
+      box-shadow: 0 4px 15px rgba(27, 58, 45, 0.03);
+      overflow: hidden;
+      border: 1px solid rgba(27, 58, 45, 0.05);
+    }
+
+    .faq-header {
+      padding: 24px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      user-select: none;
+      transition: var(--transition);
+    }
+
+    .faq-header:hover {
+      background-color: rgba(245, 239, 224, 0.2);
+    }
+
+    .faq-question {
+      font-family: var(--font-body);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin: 0;
+    }
+
+    .faq-icon-wrapper {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: var(--color-light-card);
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+
+    .faq-icon-wrapper svg {
+      width: 14px;
+      height: 14px;
+      stroke-width: 3;
+      transition: var(--transition);
+    }
+
+    .faq-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0, 1, 0, 1);
+    }
+
+    .faq-content {
+      padding: 0 30px 24px 30px;
+      color: #444;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .faq-item.active .faq-body {
+      max-height: 1000px;
+      transition: max-height 0.6s cubic-bezier(1, 0, 1, 0);
+    }
+
+    .faq-item.active .faq-icon-wrapper {
+      background-color: var(--color-accent);
+      color: var(--color-white);
+    }
+
+    .faq-item.active .faq-icon-wrapper svg {
+      transform: rotate(180deg);
+    }
+
+    .contact {
+      padding: 100px 0;
+      background-color: var(--color-bg);
+      position: relative;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+    }
+
+    .contact-info-block {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .contact-info-block .section-label {
+      margin-bottom: 12px;
+    }
+
+    .contact-info-headline {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+    }
+
+    .contact-details {
+      margin-bottom: 40px;
+    }
+
+    .contact-detail-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .contact-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--color-light-card);
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon-box svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 2.2;
+    }
+
+    .contact-detail-text h4 {
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--color-muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .contact-detail-text p {
+      font-size: 1.05rem;
+      color: var(--color-primary);
+      font-weight: 500;
+      margin-bottom: 0;
+    }
+
+    .social-row-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      color: var(--color-muted);
+      margin-bottom: 12px;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      box-shadow: 0 4px 10px rgba(232, 145, 58, 0.2);
+    }
+
+    .social-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .social-btn:hover {
+      transform: translateY(-3px);
+      background-color: var(--color-primary);
+      color: var(--color-white);
+      box-shadow: 0 8px 18px rgba(27, 58, 45, 0.25);
+    }
+
+    .contact-form-card {
+      background-color: var(--color-white);
+      padding: 50px 40px;
+      border-radius: var(--radius);
+      box-shadow: 0 15px 40px var(--color-shadow);
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin-bottom: 8px;
+    }
+
+    .form-control {
+      width: 100%;
+      height: 52px;
+      padding: 0 20px;
+      background-color: #F8F9FA;
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 8px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--color-charcoal);
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--color-accent);
+      background-color: var(--color-white);
+      box-shadow: 0 4px 12px rgba(232, 145, 58, 0.08);
+    }
+
+    select.form-control {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%232C2C2C' stroke-width='2.5'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19.5 8.25l-7.5 7.5-7.5-7.5'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 20px center;
+      background-size: 14px;
+    }
+
+    textarea.form-control {
+      height: 130px;
+      padding: 15px 20px;
+      resize: vertical;
+    }
+
+    .form-error-msg {
+      font-size: 0.75rem;
+      color: #d32f2f;
+      position: absolute;
+      bottom: -18px;
+      left: 2px;
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .form-group.invalid .form-control {
+      border-color: #d32f2f;
+      background-color: #fdf2f2;
+    }
+
+    .form-group.invalid .form-error-msg {
+      opacity: 1;
+    }
+
+    .form-submit-btn {
+      width: 100%;
+      height: 54px;
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 4px 15px rgba(232, 145, 58, 0.2);
+    }
+
+    .form-submit-btn svg {
+      width: 16px;
+      height: 16px;
+      stroke-width: 2.5;
+    }
+
+    .form-submit-btn:hover {
+      background-color: #f7a24a;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(232, 145, 58, 0.35);
+    }
+
+    .form-success-alert {
+      display: none;
+      background-color: #e8f5e9;
+      color: #2e7d32;
+      border: 1px solid #c8e6c9;
+      border-radius: 8px;
+      padding: 18px 24px;
+      text-align: center;
+      margin-top: 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .find-us {
+      padding: 80px 0 0 0;
+      background-color: var(--color-light-card);
+      position: relative;
+    }
+
+    .map-header-container {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .map-directions-btn {
+      margin-top: 15px;
+    }
+
+    .map-wrapper {
+      width: 100%;
+      height: 420px;
+      background-color: var(--color-primary);
+      position: relative;
+      line-height: 0;
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .footer {
+      background-color: var(--color-primary);
+      color: var(--color-light-card);
+      padding: 80px 0 30px 0;
+      position: relative;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.8fr 1fr 1.2fr;
+      gap: 50px;
+      margin-bottom: 60px;
+    }
+
+    .footer-logo {
+      margin-bottom: 20px;
+      display: inline-block;
+    }
+
+    .footer-brand-logo {
+      height: 72px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 14px;
+      transition: transform 0.3s ease;
+    }
+
+    .footer-brand-logo:hover {
+      transform: scale(1.08);
+    }
+
+    .footer-tagline {
+      font-size: 0.95rem;
+      opacity: 0.8;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    .whatsapp-chat-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #25d366;
+      color: var(--color-white);
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 10px rgba(37, 211, 102, 0.25);
+    }
+
+    .whatsapp-chat-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .whatsapp-chat-btn:hover {
+      background-color: #20ba59;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(37, 211, 102, 0.35);
+    }
+
+    .footer-col-title {
+      font-size: 1.15rem;
+      color: var(--color-white);
+      margin-bottom: 24px;
+      position: relative;
+      padding-bottom: 10px;
+    }
+
+    .footer-col-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 30px;
+      height: 2px;
+      background-color: var(--color-accent);
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      font-size: 0.95rem;
+      opacity: 0.8;
+      display: inline-block;
+    }
+
+    .footer-links a:hover {
+      opacity: 1;
+      color: var(--color-accent);
+      transform: translateX(4px);
+    }
+
+    .footer-newsletter-text {
+      font-size: 0.9rem;
+      opacity: 0.8;
+      margin-bottom: 20px;
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .newsletter-input {
+      flex-grow: 1;
+      height: 48px;
+      padding: 0 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(250,250,247,0.15);
+      background-color: rgba(250,250,247,0.06);
+      color: var(--color-white);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+    }
+
+    .newsletter-input:focus {
+      outline: none;
+      border-color: var(--color-accent);
+      background-color: rgba(250,250,247,0.1);
+    }
+
+    .newsletter-submit-btn {
+      height: 48px;
+      padding: 0 20px;
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .newsletter-submit-btn:hover {
+      background-color: #f7a24a;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 12px;
+    }
+
+    .footer-social-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: rgba(250,250,247,0.06);
+      color: var(--color-light-card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .footer-social-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .footer-social-btn:hover {
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      transform: translateY(-2px);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(250,250,247,0.1);
+      padding-top: 30px;
+      margin-top: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-bottom-links a:hover {
+      color: var(--color-accent);
+    }
+
+    .whatsapp-floating {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-color: #25d366;
+      color: var(--color-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+      z-index: 990;
+      transition: var(--transition);
+    }
+
+    .whatsapp-floating svg {
+      width: 32px;
+      height: 32px;
+      fill: currentColor;
+    }
+
+    .whatsapp-floating:hover {
+      transform: scale(1.1);
+      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 105px;
+      right: 30px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--color-primary);
+      color: var(--color-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      z-index: 989;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+      border: 1px solid rgba(250,250,247,0.1);
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .back-to-top svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transform: rotate(-90deg);
+    }
+
+    .back-to-top:hover {
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      transform: translateY(-3px);
+    }
+
+    @media (max-width: 1200px) {
+      .hero-title {
+        font-size: 3.8rem;
+      }
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .packages-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 992px) {
+      .navbar {
+        height: 80px;
+      }
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+      }
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+      }
+      .lightbox-arrow {
+        font-size: 2.2rem;
+        width: 44px;
+        height: 44px;
+      }
+      .lightbox-prev {
+        left: -50px;
+      }
+      .lightbox-next {
+        right: -50px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-content {
+        margin: 0;
+        padding: 0 16px;
+      }
+      .hero-title {
+        font-size: 2.8rem;
+      }
+      .hero-subtitle {
+        font-size: 1.05rem;
+      }
+
+      .nav-toggle {
+        display: flex;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--color-primary);
+        flex-direction: column;
+        justify-content: center;
+        gap: 24px;
+        transition: right 0.4s cubic-bezier(0.77, 0.2, 0.05, 1.0);
+        z-index: 1000;
+        padding: 40px;
+      }
+
+      .nav-menu.open {
+        right: 0;
+      }
+
+      .nav-link {
+        font-size: 1.4rem;
+      }
+
+      .navbar-cta-btn {
+        margin-top: 10px;
+        width: 80%;
+        max-width: 250px;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+      .packages-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-grid-2 {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .lightbox-prev {
+        left: 0;
+        top: auto;
+        bottom: -60px;
+        transform: none;
+      }
+      .lightbox-next {
+        right: 0;
+        top: auto;
+        bottom: -60px;
+        transform: none;
+      }
+      .lightbox-content-wrapper {
+        height: 70%;
+      }
+      .carousel-btn {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-title {
+        font-size: 2.3rem;
+      }
+      .hero-actions {
+        flex-direction: column;
+        width: 100%;
+        padding: 0 20px;
+      }
+      .hero-actions .btn {
+        width: 100%;
+      }
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+      .about-headline {
+        font-size: 2rem;
+      }
+      .contact-form-card {
+        padding: 30px 20px;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto !important;
+      }
+
+      .fade-in-up {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+
+      .profile-image-border {
+        animation: none !important;
+      }
+
+      .carousel-track {
+        transition: none !important;
+      }
+
+      .faq-body {
+        transition: none !important;
+      }
+
+      .modal-overlay,
+      .modal-container,
+      .lightbox,
+      .gallery-img,
+      .package-img,
+      .navbar,
+      .btn,
+      .service-card,
+      .service-icon-container,
+      .social-btn,
+      .back-to-top {
+        transition: none !important;
+      }
+
+      .chevron-down {
+        animation: none !important;
+      }
+
+      .hero-bg-wrapper {
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container navbar-container">
+
+      <a href="#hero" class="logo-container">
+        <img src="icons/logo.png" alt="Rajmala Tours and Travels Logo" class="brand-logo">
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <div class="nav-indicator-blob" id="nav-indicator-blob"></div>
+        <li class="nav-item">
+          <a href="#hero" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link">About</a>
+        </li>
+        <li class="nav-item">
+          <a href="#services" class="nav-link">Services</a>
+        </li>
+        <li class="nav-item">
+          <a href="#packages" class="nav-link">Packages</a>
+        </li>
+        <li class="nav-item">
+          <a href="#gallery" class="nav-link">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a href="#testimonials" class="nav-link">Testimonials</a>
+        </li>
+        <li class="nav-item">
+          <a href="contact.html" class="nav-link">Contact</a>
+        </li>
+        <li class="nav-item navbar-cta-btn">
+          <a href="book.html" class="btn btn-primary">Book Now</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="hero">
+
+    <div class="hero-bg-wrapper" id="hero-bg">
+      <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1600" alt="Lush misty green valley and tropical hills" class="hero-bg-image">
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content fade-in-up active">
+      <p class="hero-eyebrow">Your Native Guide to Tripura</p>
+      <h1 class="hero-title">Rajmala Tours & Travels</h1>
+      <p class="hero-subtitle">Bespoke tours, handpicked boutique hotels, and reliable private cabs in Tripura — designed by a native host who calls this home.</p>
+      <div class="hero-actions">
+        <a href="#packages" class="btn btn-primary">Explore Packages</a>
+        <a href="book.html" class="btn btn-outline-white">Book Your Trip</a>
+      </div>
+
+      <div class="hero-states-strip">
+        <span class="state-pill" data-service="Festival and Cultural Tours">Ujjayanta Palace</span>
+        <span class="state-pill" data-service="Hotel Booking">Neermahal</span>
+        <span class="state-pill" data-service="Family Travel Packages">Unakoti</span>
+        <span class="state-pill" data-service="Private Cab Booking">Chabimura</span>
+        <span class="state-pill" data-service="Solo Travel">Jampui Hills</span>
+        <span class="state-pill" data-service="Photography and Birding Tours">Narkel Kunja</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll-down">
+      <a href="#trust-bar" aria-label="Scroll down">
+        <svg class="chevron-down" viewBox="0 0 24 24">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <section class="trust-bar" id="trust-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" data-target="500">0</div>
+          <div class="stat-label">Happy Travelers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="7">0</div>
+          <div class="stat-label">States Covered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="10">0</div>
+          <div class="stat-label">Years of Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="100">0</div>
+          <div class="stat-label">Customizable Tours</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,32L60,42.7C120,53,240,75,360,74.7C480,75,600,53,720,48C840,43,960,53,1080,58.7C1200,64,1320,64,1380,64L1440,64L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z"></path>
+    </svg>
+  </div>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-left fade-in-up">
+          <div class="profile-image-container">
+            <div class="profile-image-border"></div>
+
+            <img src="icons/guide.png" alt="Local Guide Portrait" class="profile-image">
+          </div>
+          <div class="about-badges">
+            <span class="badge-item">📍 Based in Agartala</span>
+            <span class="badge-item">✅ Government Approved Tour Operator</span>
+            <span class="badge-item">🏕️ Adventure Specialist</span>
+          </div>
+        </div>
+
+        <div class="about-right fade-in-up">
+          <span class="section-label">About Your Guide</span>
+          <h2 class="about-headline">Born Here. Know Every Trail.</h2>
+          <div class="about-text">
+            <p>Welcome to Tripura! I am a Tripura native, born and raised right here in Agartala. Over the past 12 years, I have had the privilege of guiding travelers through the hidden emerald valleys, historic palaces, rock carvings, and serene water bodies that define our beautiful state.</p>
+            <p>I build journeys around the traveler's personal pace, curiosity, and comfort. Whether you are a solo backpacker looking to explore the scenic Jampui Hills or a family planning a comfortable retreat, I customize every itinerary to ensure it feels personalized, authentic, and completely hassle-free.</p>
+            <p>Through our carefully vetted network of local partners — from warm homestays and heritage hotels to the most reliable state cabs and drivers — we take care of the navigation and details. You simply focus on absorbing the magic of Tripura.</p>
+          </div>
+
+          <div class="pull-quote">
+            <p class="pull-quote-text">"I don't just take you to places. I take you inside them."</p>
+          </div>
+
+          <a href="book.html" class="about-cta-link">Plan a Trip with Me &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider divider-light">
+    <svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,64L80,58.7C160,53,320,43,480,48C640,53,800,75,960,85.3C1120,96,1280,96,1360,96L1440,96L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+    </svg>
+  </div>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <span class="section-label">Our Offerings</span>
+        <h2 class="section-title">Everything You Need, In One Place</h2>
+        <p class="section-subtitle">From the moment you land to the moment you leave — we've got it covered.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card fade-in-up">
+          <div class="service-icon-container">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <h3 class="service-title">Family Travel Packages</h3>
+          <p class="service-desc">Curated itineraries designed for families — safe routes, kid-friendly stays, and zero stress.</p>
+        </div>
+
+        <div class="service-card fade-in-up">
+          <div class="service-icon-container">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+            </svg>
+          </div>
+          <h3 class="service-title">Solo Travel</h3>
+          <p class="service-desc">Flexible solo packages with group meetups, safe hostels, and local-guide connections.</p>
+        </div>
+
+        <div class="service-card fade-in-up">
+          <div class="service-icon-container">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </div>
+          <h3 class="service-title">Honeymoon and Couples Tours</h3>
+          <p class="service-desc">Romantic escapes to misty valleys, scenic resorts, and candlelit stays in the hills.</p>
+        </div>
+
+        <div class="service-card fade-in-up">
+          <div class="service-icon-container">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
+              <circle cx="7" cy="17" r="2" />
+              <path d="M9 17h6" />
+              <circle cx="17" cy="17" r="2" />
+            </svg>
+          </div>
+          <h3 class="service-title">Private Cab Booking</h3>
+          <p class="service-desc">Comfortable, air-conditioned cabs with experienced local drivers for inter-state travel.</p>
+        </div>
+
+        <div class="service-card fade-in-up">
+          <div class="service-icon-container">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 17V7a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v10" />
+              <path d="M18 17v4" />
+              <path d="M6 17v4" />
+              <path d="M2 17h20" />
+              <circle cx="8" cy="10" r="2" />
+              <path d="M12 12h6" />
+            </svg>
+          </div>
+          <h3 class="service-title">Hotel Booking</h3>
+          <p class="service-desc">Handpicked hotels — from budget guesthouses to scenic hill resorts, across Tripura.</p>
+        </div>
+
+        <div class="service-card fade-in-up">
+          <div class="service-icon-container">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Photography and Birding Tours</h3>
+          <p class="service-desc">Special packages for wildlife photographers and birdwatchers — discover Tripura's rich biodiversity.</p>
+        </div>
+
+        <div class="service-card fade-in-up" style="grid-column: span 1;">
+          <div class="service-icon-container">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-7.5c-.5 3.5-2 6-4 7.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Festival and Cultural Tours</h3>
+          <p class="service-desc">Join Kharchi Puja, Garia Puja, Ker Puja — experience tribal culture and unique traditions of Tripura up close.</p>
+        </div>
+
+        <div class="service-card coming-soon-card fade-in-up" style="justify-content: center; align-items: center; border: 2px dashed rgba(201, 154, 69, 0.4); background-color: transparent; box-shadow: none; padding: 40px 30px; text-align: center; display: flex; flex-direction: column; cursor: default;">
+          <div class="loader-container" style="margin-bottom: 24px;">
+            <div class="pulse-loader" style="width: 45px; height: 45px; border-radius: 50%; background-color: var(--color-accent); opacity: 0.8; animation: pulse-anim 2s infinite ease-in-out;"></div>
+          </div>
+          <h3 style="font-family: var(--font-display); font-size: 20px; color: var(--color-primary); margin-bottom: 12px; font-weight: 700;">More Services Coming Soon</h3>
+          <p style="font-family: var(--font-body); font-size: 14px; color: var(--color-muted); max-width: 240px; line-height: 1.6;">We are working on expanding our services to make your Tripura trip even more memorable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" style="background-color: var(--color-light-card);">
+    <svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,96L80,85.3C160,75,320,53,480,53C640,53,800,75,960,80C1120,85,1280,75,1360,70.7L1440,66.7L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+    </svg>
+  </div>
+
+  <section class="packages" id="packages">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <span class="section-label">Curated Journeys</span>
+        <h2 class="section-title">Popular Tour Packages</h2>
+        <p class="section-subtitle">All-inclusive packages crafted for every kind of traveler</p>
+      </div>
+
+      <div class="packages-grid">
+
+        <div class="package-card fade-in-up">
+          <div class="package-img-wrapper">
+            <img src="photos/ujjayanta palace.jpeg" alt="Ujjayanta Palace, Agartala" class="package-img">
+            <span class="package-badge">Quick Getaway</span>
+          </div>
+          <div class="package-content">
+            <h3 class="package-title">Tripura Tour Package — 3N/4D</h3>
+            <ul class="package-highlights">
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Ujjayanta Palace &amp; Heritage Park
+              </li>
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Neermahal Palace Visit by Boat
+              </li>
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Tripureswari Temple Shakti Peeth
+              </li>
+            </ul>
+            <div class="package-price-row">
+              <div class="package-price-label">Price</div>
+              <div class="package-price">Enquire</div>
+            </div>
+            <div class="package-buttons">
+              <button class="btn btn-outline-primary open-modal-btn" data-modal="modal-tripura-3n4d">View Details</button>
+              <a href="book.html?package=Tripura Tour Package (3N/4D)" class="btn btn-primary book-pkg-btn" data-package="Tripura Tour Package (3N/4D)">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card fade-in-up">
+          <div class="package-img-wrapper">
+            <img src="photos/neermahal.jpeg" alt="Neermahal Palace, Melaghar" class="package-img">
+            <span class="package-badge">Most Popular</span>
+          </div>
+          <div class="package-content">
+            <h3 class="package-title">Tripura Tour Package — 5N/6D</h3>
+            <ul class="package-highlights">
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Chabimura Amazon-style Boating
+              </li>
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Unakoti Rock-Cut Relief Site
+              </li>
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Scenic Jampui Hills &amp; Eden Lodge
+              </li>
+            </ul>
+            <div class="package-price-row">
+              <div class="package-price-label">Price</div>
+              <div class="package-price">Enquire</div>
+            </div>
+            <div class="package-buttons">
+              <button class="btn btn-outline-primary open-modal-btn" data-modal="modal-tripura-5n6d">View Details</button>
+              <a href="book.html?package=Tripura Tour Package (5N/6D)" class="btn btn-primary book-pkg-btn" data-package="Tripura Tour Package (5N/6D)">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card fade-in-up">
+          <div class="package-img-wrapper">
+            <img src="photos/Narkel Kunja Tripura.jpg" alt="Coconut Island Dumboor Lake, Tripura" class="package-img">
+            <span class="package-badge">Best Value</span>
+          </div>
+          <div class="package-content">
+            <h3 class="package-title">Tripura Tour Package — 6N/7D</h3>
+            <ul class="package-highlights">
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Dumboor Lake &amp; Coconut Island
+              </li>
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Jampui Hills &amp; Eden Lodge Stay
+              </li>
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Unakoti Site &amp; Sepahijala Zoo
+              </li>
+            </ul>
+            <div class="package-price-row">
+              <div class="package-price-label">Price</div>
+              <div class="package-price">Enquire</div>
+            </div>
+            <div class="package-buttons">
+              <button class="btn btn-outline-primary open-modal-btn" data-modal="modal-tripura-6n7d">View Details</button>
+              <a href="book.html?package=Tripura Tour Package (6N/7D)" class="btn btn-primary book-pkg-btn" data-package="Tripura Tour Package (6N/7D)">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card fade-in-up">
+          <div class="package-img-wrapper">
+            <img src="photos/Unakoti (1).JPG" alt="Unakoti Rock Cut Relief, Tripura" class="package-img">
+            <span class="package-badge">Grand Explorer</span>
+          </div>
+          <div class="package-content">
+            <h3 class="package-title">Tripura Tour Package — 7N/8D</h3>
+            <ul class="package-highlights">
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Indo-Bangla Moitri Setu &amp; Pilak
+              </li>
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Mahamuni Buddhist Pagoda
+              </li>
+              <li class="package-highlight-item">
+                <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Complete Heritage &amp; Nature Trail
+              </li>
+            </ul>
+            <div class="package-price-row">
+              <div class="package-price-label">Price</div>
+              <div class="package-price">Enquire</div>
+            </div>
+            <div class="package-buttons">
+              <button class="btn btn-outline-primary open-modal-btn" data-modal="modal-tripura-7n8d">View Details</button>
+              <a href="book.html?package=Tripura Tour Package (7N/8D)" class="btn btn-primary book-pkg-btn" data-package="Tripura Tour Package (7N/8D)">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card coming-soon-card fade-in-up" style="justify-content: center; align-items: center; border: 2px dashed rgba(201, 154, 69, 0.4); background-color: transparent; box-shadow: none; padding: 40px 30px; text-align: center; min-height: 400px; display: flex; flex-direction: column;">
+          <div class="loader-container" style="margin-bottom: 24px;">
+            <div class="pulse-loader" style="width: 50px; height: 50px; border-radius: 50%; background-color: var(--color-accent); opacity: 0.8; animation: pulse-anim 2s infinite ease-in-out;"></div>
+          </div>
+          <h3 style="font-family: var(--font-display); font-size: 22px; color: var(--color-primary); margin-bottom: 12px; font-weight: 700;">More Packages Coming Soon</h3>
+          <p style="font-family: var(--font-body); font-size: 14px; color: var(--color-muted); max-width: 220px; line-height: 1.6;">We are currently designing new exclusive itineraries for unexplored destinations in Tripura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-overlay" id="contact-modal">
+    <div class="modal-container" style="max-width: 600px; width: 90%;">
+      <button class="modal-close-btn" id="close-contact-modal">&times;</button>
+      <div class="modal-header-img" style="height: 120px; background-color: var(--color-primary); display: flex; align-items: center; justify-content: center; position: relative;">
+        <div class="modal-header-overlay" style="background: linear-gradient(180deg, rgba(13,36,28,0.5) 0%, var(--color-primary) 100%);"></div>
+        <h2 class="modal-header-title" style="bottom: 24px; position: absolute; text-align: center; width: 100%;">Enquire About a Service</h2>
+      </div>
+      <div class="modal-body" style="padding: 24px;">
+        <form id="modal-contact-form" novalidate>
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label class="form-label" for="modal-full-name">Full Name *</label>
+              <input class="form-control" type="text" id="modal-full-name" required placeholder="John Doe">
+              <span class="form-error-msg">Please enter your name</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="modal-phone-number">Phone Number *</label>
+              <input class="form-control" type="tel" id="modal-phone-number" required placeholder="10-digit mobile number">
+              <span class="form-error-msg">Enter a valid 10-digit number</span>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label class="form-label" for="modal-email-address">Email Address *</label>
+              <input class="form-control" type="email" id="modal-email-address" required placeholder="johndoe@email.com">
+              <span class="form-error-msg">Enter a valid email address</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="modal-select-service">Select Service *</label>
+              <select class="form-control" id="modal-select-service" required>
+                <option value="" disabled selected>Choose a Service</option>
+                <option value="Family Travel Packages">Family Travel Packages</option>
+                <option value="Solo Travel">Solo Travel</option>
+                <option value="Honeymoon and Couples Tours">Honeymoon and Couples Tours</option>
+                <option value="Private Cab Booking">Private Cab Booking</option>
+                <option value="Hotel Booking">Hotel Booking</option>
+                <option value="Photography and Birding Tours">Photography and Birding Tours</option>
+                <option value="Festival and Cultural Tours">Festival and Cultural Tours</option>
+              </select>
+              <span class="form-error-msg">Please select a service</span>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label class="form-label" for="modal-travel-date">Travel Date</label>
+              <input class="form-control" type="date" id="modal-travel-date">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="modal-travelers-count">Number of Travelers *</label>
+              <input class="form-control" type="number" id="modal-travelers-count" min="1" required placeholder="1">
+              <span class="form-error-msg">Must be 1 or more</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="modal-message">Message *</label>
+            <textarea class="form-control" id="modal-message" required placeholder="Describe your travel plan, dates, and customize details..." style="height: 100px;"></textarea>
+            <span class="form-error-msg">Please write a brief message</span>
+          </div>
+
+          <button class="form-submit-btn" type="submit">
+            Send Enquiry
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" style="width: 16px; height: 16px;">
+              <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+          </button>
+        </form>
+
+        <div class="form-success-alert" id="modal-success-alert" style="display: none; background-color: #e8f5e9; color: #2e7d32; border: 1px solid #c8e6c9; border-radius: 8px; padding: 18px 24px; text-align: center; margin-top: 10px; font-weight: 600;">
+          We'll reach out within 24 hours!
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-tripura-3n4d">
+    <div class="modal-container">
+      <button class="modal-close-btn">&times;</button>
+      <div class="modal-header-img">
+        <img src="photos/ujjayanta palace.jpeg" alt="Ujjayanta Palace, Agartala">
+        <div class="modal-header-overlay"></div>
+        <h2 class="modal-header-title">Tripura Tour Package — 3N/4D</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-itinerary">
+          <h3 class="modal-section-title">Day-by-Day Itinerary</h3>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 1: Airport Arrival &amp; Agartala Local Sightseeing</div>
+            <p>Receive from airport. Check-in hotel at 12 noon. Visit Ujjayanta Palace Museum, Heritage Park, Jagannath Temple, and watch the Akhaura Border Checkpost Flag Parade (only on Saturday &amp; Sunday). Enjoy the Ujjayanta Light &amp; Sound Show in the evening. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 2: Kasba Kali Temple, Sepahijala Zoo &amp; Neermahal Palace</div>
+            <p>Visit Kashba Kali Temple along the Comilla Border. Explore Sepahijala Zoo (Friday close). Travel to Melaghar and visit the Neermahal Water Palace by boat. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 3: Tripureswari Temple, Chabimura &amp; Chandibari Temple</div>
+            <p>Darshan at Tripureswari Mata Mandir (Shakti Peeth). Chabimura site visit by boating on River Gomti, which feels like the Amazon River. Visit Chandibari Temple at Amarpur. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 4: Drop to Airport, Tour Ends</div>
+            <p>Breakfast and check-out. Drop to Agartala Airport for your onward journey. Tour ends.</p>
+          </div>
+        </div>
+
+        <div class="modal-grid-2">
+          <div>
+            <h3 class="modal-section-title">Inclusions and Exclusions</h3>
+            <ul class="checklist-list">
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> AC Cab for all sightseeing &amp; transfers</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Hotel stay in Agartala</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Boat ride charges at Neermahal</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Daily breakfast</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Entry tickets &amp; camera charges at sites</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Boating charges at Chabimura</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Lunches &amp; dinners</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="modal-section-title">What to Pack</h3>
+            <ul class="checklist-list">
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Comfortable shoes for walking</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Modest clothes for temple visits</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Umbrella or light raincoat</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Personal water bottle &amp; insect repellent</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-primary modal-enquire-btn" data-package="Tripura Tour Package (3N/4D)">Enquire About This Package</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-tripura-5n6d">
+    <div class="modal-container">
+      <button class="modal-close-btn">&times;</button>
+      <div class="modal-header-img">
+        <img src="photos/neermahal.jpeg" alt="Neermahal Palace, Melaghar">
+        <div class="modal-header-overlay"></div>
+        <h2 class="modal-header-title">Tripura Tour Package — 5N/6D</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-itinerary">
+          <h3 class="modal-section-title">Day-by-Day Itinerary</h3>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 1: Airport Arrival &amp; Agartala Local Sightseeing</div>
+            <p>Receive from airport. Check-in hotel at 12 noon. Visit Ujjayanta Palace Museum (Monday close), Heritage Park, Jagannath Temple, and watch the Akhaura Border Checkpost Flag Parade (only on Saturday &amp; Sunday). Enjoy the Ujjayanta Light &amp; Sound Show. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 2: Kasba Kali Temple, Sepahijala Zoo &amp; Neermahal Palace</div>
+            <p>Visit Kashba Kali Temple along the Comilla Border. Explore Sepahijala Zoo (Friday close). Travel to Melaghar and visit the Neermahal Water Palace by boat. Night at Udaipur.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 3: Tripureswari Temple, Chabimura &amp; Chandibari Temple</div>
+            <p>Darshan at Tripureswari Mata Mandir (Shakti Peeth). Chabimura site visit by boating on River Gomti, which feels like the Amazon River. Visit Chandibari Temple at Amarpur. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 4: Unakoti Rock-Cut Reliefs</div>
+            <p>Drive to Kailashahar and visit the colossal rock-cut sculptures of Unakoti. Night at Eden Tourist Lodge (3*), Jampui Hill.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 5: Jampui Hills Visit &amp; Drive to Agartala</div>
+            <p>Explore the scenic view points and village trails of Jampui Hills for a while. Drive back to Agartala. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 6: Drop to Airport, Tour Ends</div>
+            <p>Breakfast and check-out. Drop to Agartala Airport. Tour ends.</p>
+          </div>
+        </div>
+
+        <div class="modal-grid-2">
+          <div>
+            <h3 class="modal-section-title">Inclusions and Exclusions</h3>
+            <ul class="checklist-list">
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Private AC vehicle for all days</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Accommodation in Jampui, Udaipur &amp; Agartala</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Boat ride charges at Neermahal</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Daily breakfast</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Entry tickets &amp; guide fees</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Boating charges at Chabimura</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Lunches &amp; dinners</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="modal-section-title">What to Pack</h3>
+            <ul class="checklist-list">
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Sturdy walking shoes for Unakoti &amp; hills</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Light sweater or jacket for Jampui Hills</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Modest clothes for temple visits</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Personal water bottle &amp; camera</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-primary modal-enquire-btn" data-package="Tripura Tour Package (5N/6D)">Enquire About This Package</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-tripura-6n7d">
+    <div class="modal-container">
+      <button class="modal-close-btn">&times;</button>
+      <div class="modal-header-img">
+        <img src="photos/Narkel Kunja Tripura.jpg" alt="Coconut Island Dumboor Lake, Tripura">
+        <div class="modal-header-overlay"></div>
+        <h2 class="modal-header-title">Tripura Tour Package — 6N/7D</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-itinerary">
+          <h3 class="modal-section-title">Day-by-Day Itinerary</h3>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 1: Airport Arrival &amp; Agartala Local Sightseeing</div>
+            <p>Receive from airport. Check-in hotel at 12 noon. Visit Ujjayanta Palace Museum (Monday close), Heritage Park, Jagannath Temple, and watch the Akhaura Border Checkpost Flag Parade (only on Saturday &amp; Sunday). Enjoy the Ujjayanta Light &amp; Sound Show. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 2: Kasba Kali Temple, Sepahijala Zoo &amp; Neermahal Palace</div>
+            <p>Visit Kashba Kali Temple along the Comilla Border. Explore Sepahijala Zoo (Friday close). Travel to Melaghar and visit the Neermahal Water Palace by boat. Night at Udaipur.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 3: Tripureswari Temple, Chabimura &amp; Chandibari Temple</div>
+            <p>Darshan at Tripureswari Mata Mandir (Shakti Peeth). Chabimura site visit by boating on River Gomti, which feels like the Amazon River. Visit Chandibari Temple at Amarpur. Night at Sagarika Tourist Lodge, Amarpur.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 4: Dumboor Lake &amp; Coconut Island</div>
+            <p>Experience a beautiful boat ride across Dumboor Lake and reach the famous Coconut Island (Narkel Kunja) by boat. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 5: Unakoti Rock-Cut Reliefs</div>
+            <p>Drive to Kailashahar and visit the majestic rock-cut sculptures of Unakoti. Night at Eden Tourist Lodge (3*), Jampui Hill.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 6: Jampui Hills Visit &amp; Drive to Agartala</div>
+            <p>Explore the scenic view points and village trails of Jampui Hills for a while. Drive back to Agartala. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 7: Drop to Airport, Tour Ends</div>
+            <p>Breakfast and check-out. Drop to Agartala Airport. Tour ends.</p>
+          </div>
+        </div>
+
+        <div class="modal-grid-2">
+          <div>
+            <h3 class="modal-section-title">Inclusions and Exclusions</h3>
+            <ul class="checklist-list">
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Private AC vehicle for all transfers &amp; tours</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Stay at Sagarika Tourist Lodge, Eden Tourist Lodge, Udaipur &amp; Agartala</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Boat ride charges at Neermahal and Dumboor Lake</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Daily breakfast</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Entry tickets &amp; guide fees</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Boating charges at Chabimura</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Lunches &amp; dinners</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="modal-section-title">What to Pack</h3>
+            <ul class="checklist-list">
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Comfortable walking shoes</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Sun hat and shades for lake boating</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Light woolens for Jampui Hills</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Modest clothes for temple visits</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-primary modal-enquire-btn" data-package="Tripura Tour Package (6N/7D)">Enquire About This Package</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-tripura-7n8d">
+    <div class="modal-container">
+      <button class="modal-close-btn">&times;</button>
+      <div class="modal-header-img">
+        <img src="photos/Unakoti (1).JPG" alt="Unakoti Rock Cut Relief, Tripura">
+        <div class="modal-header-overlay"></div>
+        <h2 class="modal-header-title">Tripura Tour Package — 7N/8D</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-itinerary">
+          <h3 class="modal-section-title">Day-by-Day Itinerary</h3>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 1: Airport Arrival &amp; Agartala Sightseeing</div>
+            <p>Receive from airport. Visit Ujjayanta Palace Museum (Monday close), Heritage Park, Purbasha Handloom &amp; Handicrafts Govt Emporium, Jagannath Temple, and watch the Akhaura Border Flag Lowering Parade (Saturday &amp; Sunday). Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 2: Unakoti Rock-Cut Sculptures</div>
+            <p>Drive to Kailashahar and visit the colossal rock carvings of Unakoti. Night at Eden Tourist Lodge (3*), Jampui Hills.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 3: Jampui Hills Sightseeing &amp; Fourteen Gods Temple</div>
+            <p>Explore Jampui Hills sightseeing view points. Drive back towards Agartala, visiting Chaturdasha Devata Temple (14 Gods Temple) on the way. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 4: Kasba Kali Mandir, Sepahijala Zoo &amp; Neermahal</div>
+            <p>Visit Kasba Kali Mandir, Sepahijala Zoo, and take a scenic boat trip to Neermahal Water Palace in Melaghar. Night at Udaipur.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 5: Tripureswari Temple, Moitri Setu, Pilak &amp; Mahamuni Pagoda</div>
+            <p>Darshan at Tripureswari Temple. Visit the Indo-Bangla Moitri Setu (built by Indian Govt, future corridor of North East) at Sabroom. Explore Pilak archaeological site and Mahamuni Buddhist Pagoda. Night at Udaipur.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 6: Bhubaneswari Temple, Chabimura Boating &amp; Chandibari</div>
+            <p>Visit Bhubaneswari Temple &amp; Old Rajbari. Go boating on River Gomti at Chabimura. Visit Chandibari Temple. Night at Sagarika Guest House, Amarpur.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 7: Dumboor Lake &amp; Coconut Island</div>
+            <p>Scenic boating at Dumboor Lake and visit Coconut Island by boat. Night at Agartala.</p>
+          </div>
+          <div class="itinerary-day">
+            <div class="itinerary-title">Day 8: Drop to Airport, Tour Ends</div>
+            <p>Breakfast and check-out. Drop to Agartala Airport. Tour ends.</p>
+          </div>
+        </div>
+
+        <div class="modal-grid-2">
+          <div>
+            <h3 class="modal-section-title">Inclusions and Exclusions</h3>
+            <ul class="checklist-list">
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Private AC SUV/cab for all 8 days</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Stay at Udaipur, Sagarika (Amarpur), Eden (Jampui) &amp; Agartala</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Neermahal &amp; Dumboor Lake boat charges</li>
+              <li><svg class="inclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Daily breakfast</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Entry tickets &amp; site guide fees</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Boating charges at Chabimura</li>
+              <li><svg class="exclusion-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Lunches &amp; dinners</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="modal-section-title">What to Pack</h3>
+            <ul class="checklist-list">
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Walking/trekking shoes for ruins and hills</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Sun hat and sunglasses</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Light woolens for Jampui Hills</li>
+              <li><svg class="pack-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg> Modest clothes for temples/shrines</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-primary modal-enquire-btn" data-package="Tripura Tour Package (7N/8D)">Enquire About This Package</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <span class="section-label">Field Diaries</span>
+        <h2 class="section-title">Moments From the Field</h2>
+        <p class="section-subtitle">Real trips. Real people. Real Tripura.</p>
+      </div>
+
+      <div class="gallery-grid">
+
+        <div class="gallery-item fade-in-up" data-src="photos/Unakoti (1).JPG" data-caption="Unakoti Rock Carvings, Kailashahar">
+          <img src="photos/Unakoti (1).JPG" alt="Unakoti Rock Carvings" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Unakoti Rock Carvings, Kailashahar</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/ujjayanta palace.jpeg" data-caption="Ujjayanta Palace, Agartala">
+
+          <img src="photos/ujjayanta palace.jpeg" alt="Ujjayanta Palace" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Ujjayanta Palace, Agartala</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/neermahal.jpeg" data-caption="Neermahal Water Palace, Melaghar">
+
+          <img src="photos/neermahal.jpeg" alt="Neermahal Palace" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Neermahal Palace, Melaghar</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/Chabimura Tripura Image.jpeg" data-caption="Chabimura Gorge and River, Amarpur">
+          <img src="photos/Chabimura Tripura Image.jpeg" alt="Chabimura River Gorge" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Chabimura Gorge, Amarpur</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/Chabimura Tripura Image (1).jpeg" data-caption="Chabimura Rock-Cut Sculptures, Amarpur">
+          <img src="photos/Chabimura Tripura Image (1).jpeg" alt="Chabimura Rock Relief" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Chabimura Reliefs, Amarpur</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/dumboor.avif" data-caption="Dumboor Lake Vistas, Gandacherra">
+          <img src="photos/dumboor.avif" alt="Dumboor Lake" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Dumboor Lake, Gandacherra</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/Narkel Kunja Tripura.jpg" data-caption="Narkel Kunjo Island Shoreline, Dumboor Lake">
+          <img src="photos/Narkel Kunja Tripura.jpg" alt="Narkel Kunjo Shoreline" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Narkel Kunjo Shore, Dumboor</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/narkel kunjo.jpg" data-caption="Narkel Kunjo Coconut Palms, Dumboor Lake">
+          <img src="photos/narkel kunjo.jpg" alt="Narkel Kunjo Coconut Palms" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Narkel Kunjo Palms, Dumboor</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/narkel kunjo 2.jpg" data-caption="Narkel Kunjo Islands View, Dumboor Lake">
+          <img src="photos/narkel kunjo 2.jpg" alt="Narkel Kunjo Islands View" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Narkel Kunjo View, Dumboor</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/jampui hills.JPG" data-caption="Jampui Hills Lush Ridges, North Tripura">
+          <img src="photos/jampui hills.JPG" alt="Jampui Hills Ridges" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Jampui Ridges, North Tripura</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/Jampui Hills Paragliding.jpeg" data-caption="Jampui Hills Paragliding and Adventure">
+          <img src="photos/Jampui Hills Paragliding.jpeg" alt="Jampui Hills Paragliding" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Jampui Adventure, North Tripura</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/shepahijala.jpeg" data-caption="Sepahijala Sanctuary Entrance Gate, Bishalgarh">
+          <img src="photos/shepahijala.jpeg" alt="Sepahijala Sanctuary Gate" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Sepahijala Sanctuary Gate</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/sepahijala spectacled monkey.jpg" data-caption="Spectacled Monkey, Sepahijala Wildlife Sanctuary">
+          <img src="photos/sepahijala spectacled monkey.jpg" alt="Spectacled Monkey at Sepahijala Sanctuary" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Spectacled Monkey, Sepahijala</p>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up" data-src="photos/tripureswari.jpg" data-caption="Tripureswari Sundari Temple, Udaipur">
+          <img src="photos/tripureswari.jpg" alt="Tripureswari Temple" class="gallery-img">
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Tripureswari Temple, Udaipur</p>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <div class="lightbox-content-wrapper">
+      <span class="lightbox-arrow lightbox-prev" id="lightbox-prev">&#10094;</span>
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+      <span class="lightbox-arrow lightbox-next" id="lightbox-next">&#10095;</span>
+    </div>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <span class="section-label">Guest Feedback</span>
+        <h2 class="section-title">What Travelers Say</h2>
+      </div>
+
+      <div class="testimonials-carousel fade-in-up" id="testimonials-carousel">
+        <button class="carousel-btn carousel-btn-prev" id="carousel-prev" aria-label="Previous slide">&#10094;</button>
+        <button class="carousel-btn carousel-btn-next" id="carousel-next" aria-label="Next slide">&#10095;</button>
+
+        <div class="carousel-track-wrapper">
+          <div class="carousel-track" id="carousel-track">
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"We (two families group of four adults)explore south Tripura and Agartala with Rajmala tours and travels in four days and five nights, two days in Agartala and two days in Udaipur(Matabari). We are happy to enjoy the tour very much. Thanks to Sukanta Babu for arranging this joyful pilgrim tour package in a very good price for us."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1566492031773-4f4e44671857?auto=format&fit=crop&q=80&w=150" alt="Ardhendu Sekhar Sarkar" class="reviewer-avatar">
+                <span class="reviewer-name">Ardhendu Sekhar Sarkar</span>
+                <span class="reviewer-city">Agartala (Local Guide)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Mr. Sukanta Chakravorty who owns the travel agency is an well behaved, polite gentlemen of high personality. We didn't experience any inconvenience during conduct of the sightseeing package. We only feel discomfort in carrying our luggage from/to the Airport to/from the hotel due to non-availability of sufficient space in the luggage store in the taxi because of the installation of CNG cylinder inside the dicky."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="Basudev Das" class="reviewer-avatar">
+                <span class="reviewer-name">Basudev Das</span>
+                <span class="reviewer-city">Kolkata</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Tripura trip organized by Rajmala Tour and Travels was excellent. Rajmala planned the tour, arranged stay and provided vehicular support. Vehicle and driver were excellent. Rajmala is a very good partner for your plan at Tripura."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1624561172888-ac93c696e10c?auto=format&fit=crop&q=80&w=150" alt="Mihir Kumar Saha" class="reviewer-avatar">
+                <span class="reviewer-name">Mihir Kumar Saha</span>
+                <span class="reviewer-city">Guwahati</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Rajmala Tours and Travels made our family vacation to Tripura absolutely unforgettable. From the booking process to our stay at Neermahal, everything was seamless and beautifully organized. The local cuisine recommendations were a huge plus!"</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=150" alt="Priya Sharma" class="reviewer-avatar">
+                <span class="reviewer-name">Priya Sharma</span>
+                <span class="reviewer-city">Delhi</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"As a solo female traveler visiting Unakoti and Jampui Hills, I felt incredibly safe and supported by Rajmala's team. The guides were professional, polite, and deeply knowledgeable about the local culture."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=150" alt="Anjali Sen" class="reviewer-avatar">
+                <span class="reviewer-name">Anjali Sen</span>
+                <span class="reviewer-city">Kolkata</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Thank you for your lovely support to make our Tripura Tour memorable. The Driver Akash is superb. His behaviour and attitude are very pleasant and he is always ready to help us. Only staying hotel in Purnima is not satisfactory. But overall very happy."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150" alt="Tapas Kumar Mukherjee" class="reviewer-avatar">
+                <span class="reviewer-name">Tapas Kumar Mukherjee</span>
+                <span class="reviewer-city">Tripura Traveler (8 months ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Reliable travel agent. Drivers are good behaved. Cheap rate."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150" alt="pulak das" class="reviewer-avatar">
+                <span class="reviewer-name">pulak das</span>
+                <span class="reviewer-city">Tripura Traveler (7 months ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Very nice tour and sightseeing organiser. Sukantada is very polite and well behaved person. Vehicle and driver provided both are very good."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150" alt="Susanta Debnath" class="reviewer-avatar">
+                <span class="reviewer-name">Susanta Debnath</span>
+                <span class="reviewer-city">Tripura Traveler (6 months ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Recently we took car from Rajmala tours and travels for our 7 day Tripura trip. We took airport to airport package with them. The car was in excellent condition, neat and clean. Our driver for the trip, Akash, is a really good person. He is very punctual and with good behavior. Thanks to Rajmala travels for making our trip smooth and memorable."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" alt="Ayana Mazumdar" class="reviewer-avatar">
+                <span class="reviewer-name">Ayana Mazumdar</span>
+                <span class="reviewer-city">Tripura Traveler (1 year ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Recently we visited Tripura for a vacation family trip. They provided us a car for a customized trip of the entire state including Kumarghat, Amarpur, Udaipur and Agartala. Our driver Amitabha Dutta is really nice and a cool person. He not only drove the car with extreme patience and control but also guided us as much as possible especially about food outlets in remote places like Khowai or Pilak. We also should mention the owner Sukanta Babu whose hospitality is heart touching. Our trip would not be so balanced and beautiful without their assistance."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&q=80&w=150" alt="J Moner Koner Baire Achyut" class="reviewer-avatar">
+                <span class="reviewer-name">J Moner Koner Baire Achyut</span>
+                <span class="reviewer-city">Tripura Traveler (1 year ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"My experience with Rajmala Tour and Travels was very pleasant. Drivers assigned to me were very courteous and had good communication skills. At the end of every day sir used to call me and ask if I have reached the hotel safely and on time. He also made plans for next day and updated me prior. I’d suggest to anyone interested in exploring Tripura contact Rajmala Tour and Travels for a safe and beautiful experience."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=150" alt="Harish T H" class="reviewer-avatar">
+                <span class="reviewer-name">Harish T H</span>
+                <span class="reviewer-city">Tripura Traveler (2 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"This was our first trip to Tripura and we took our transport services from Rajmala Tour & Travels. The cars provided was well maintained and comfortable and drivers were very good. Mr. Chakraborty was very cooperative, planned our day trip to Udaipur and gave us very useful suggestions. Overall it was a very pleasant experience in Tripura and will contact Rajmala for our future tours too. Highly recommended."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150" alt="A Dhara" class="reviewer-avatar">
+                <span class="reviewer-name">A Dhara</span>
+                <span class="reviewer-city">Tripura Traveler (7 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Recently visited Tripura. Our tour plan, vehicle and hotel booking were done by Sukanta Babu, owner of this travel agency. Sukanta Babu is a very nice person, very helpful in nature and you can rely on him. He always kept in touch with us during our total tour. Our vehicle driver Santosh Babu is very experienced and a very good person. Our return train from Agartala was at 5.30 a.m and Santosh Babu personally called us at around 5 a.m to know whether we reached at station or not. Very touchy indeed. We are very satisfied with our tour with Rajmala Tour and Travels. Highly recommended."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=150" alt="ATIN RAY" class="reviewer-avatar">
+                <span class="reviewer-name">ATIN RAY</span>
+                <span class="reviewer-city">Tripura Traveler (3 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"It was a fantastic and excellent service. For us it was new thing but you make our trip so memorable. All the hotels you gave were so clean and the behaviour was unbelievable. Thank you Rajamala Tour and Travels for making our trip so memorable."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150" alt="Ayesha Rathore" class="reviewer-avatar">
+                <span class="reviewer-name">Ayesha Rathore</span>
+                <span class="reviewer-city">Tripura Traveler (5 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Our tour plan: Day 1: Agartala local and border. Day 2: Jampui Hill. Day 3: Unakoti, Barmura Eco Park, 14 Goddess Temple. Day 4: Chabimura, Tripureswari Temple, Udaipur. Day 5: Neermahal, Sipahijala, Kamala Sagar. Experience: Highly satisfactory. Owner Sukanta Babu is trustworthy and his behavior is excellent. The vehicle tempo traveller and driver Santosh Debnath were excellent and highly experienced."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="DEBANJAN CHAKRABORTY" class="reviewer-avatar">
+                <span class="reviewer-name">DEBANJAN CHAKRABORTY</span>
+                <span class="reviewer-city">Tripura Traveler (4 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Best experience with Rajmala Tour & Travellers. Very polite, good behavior and excellent tour planner. Driver Abhijit was also very familiar. Cost of tour was very reasonable. Really I feel very comfortable."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150" alt="Ravi Lal" class="reviewer-avatar">
+                <span class="reviewer-name">Ravi Lal</span>
+                <span class="reviewer-city">Tripura Traveler (6 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Very few remember the importance of reviewing for a travel agent but I wasn’t one of them. I appreciate every effort by this agency. I loved their service and recommend everyone to boost their experience by availing the plan of this agency. Thank you Rajmala, thanks a lot."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150" alt="Punnayan Saha" class="reviewer-avatar">
+                <span class="reviewer-name">Punnayan Saha</span>
+                <span class="reviewer-city">Tripura Traveler (2 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Think Tripura—Think Rajmala as your travel partner. I take special mention of prop. Sukanta, a very nice person who can help you plan your trip. I took an Innova for 5 days. Driver Uttam was a nice guy and an expert too. Overall compared to any other travel agencies, this is surely the most authentic and the best."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&q=80&w=150" alt="Sourabh" class="reviewer-avatar">
+                <span class="reviewer-name">Sourabh</span>
+                <span class="reviewer-city">Tripura Traveler (7 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"Best touring experience I ever got because of Rajmala. Very polite and honest owner as well as the drivers were the same. They take their customers as top priority and serve with the best they can. I would suggest every outsider who had a dream to tour this little hilly state to plan their holiday here with Rajmala Tours and Travels."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150" alt="Tultul Bhattacharjee" class="reviewer-avatar">
+                <span class="reviewer-name">Tultul Bhattacharjee</span>
+                <span class="reviewer-city">Tripura Traveler (6 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"The owner was too polite and helpful. Overall the experience was made adventurous and exciting by this travel agency. 5-star review for this agency. I will recommend everyone outside this state to contact this agency."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=150" alt="Aditya" class="reviewer-avatar">
+                <span class="reviewer-name">Aditya</span>
+                <span class="reviewer-city">Tripura Traveler (2 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"My entire tour organized by Rajmala was extremely well maintained. Good behaviour from both Mr. Sukanta Babu and my car pilot Tapas. If I come again I will be with Rajmala definitely."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=150" alt="Pankaj Ghosh" class="reviewer-avatar">
+                <span class="reviewer-name">Pankaj Ghosh</span>
+                <span class="reviewer-city">Tripura Traveler (5 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <svg class="quote-svg" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="testimonial-text">"A beautiful experience at Tripura and a good hospitality of Rajmala Tour always remembered in mind. A great experience of travelling with driver Khokon Chakraborty."</p>
+              <div class="reviewer-meta">
+                <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=150" alt="Kausik Ghata" class="reviewer-avatar">
+                <span class="reviewer-name">Kausik Ghata</span>
+                <span class="reviewer-city">Tripura Traveler (7 years ago)</span>
+                <div class="star-rating">
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg class="star-icon empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <span class="section-label">Got Questions?</span>
+        <h2 class="section-title">Common Questions</h2>
+      </div>
+
+      <div class="faq-container fade-in-up">
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3 class="faq-question">How do I book a tour with you?</h3>
+            <div class="faq-icon-wrapper">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </div>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              You can easily start booking by filling out our enquiry form in the "Contact Us" section, selecting your preferred tour packages, or simply chatting directly with us on WhatsApp using the floating button on the bottom right. We will get back to you within 24 hours with custom quotes.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3 class="faq-question">What is the best time to visit Tripura?</h3>
+            <div class="faq-icon-wrapper">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </div>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              The best period is generally between October and April when the weather is pleasant, cool, and ideal for sightseeing. Festivals like the Orange Festival in Jampui Hills (November) and Kharchi Puja are highlights of this season. The monsoon season (June to September) brings lush green landscapes, though heavy rains can occasionally occur.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3 class="faq-question">Are your cabs available for airport pickups?</h3>
+            <div class="faq-icon-wrapper">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </div>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              Yes. We provide airport pickups and drop-offs directly at Maharaja Bir Bikram Airport in Agartala (IXA). Our experienced drivers will be waiting for you directly at the arrivals terminal.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3 class="faq-question">Can I customize a package for my group?</h3>
+            <div class="faq-icon-wrapper">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </div>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              Yes. All our tours are 100% customizable. You can adjust the number of days, swap out locations, change accommodation tiers, and select specific transit options. Let us know what you'd like to adjust in the contact form, and we'll craft the perfect plan.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3 class="faq-question">What payment methods do you accept?</h3>
+            <div class="faq-icon-wrapper">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </div>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              We accept bank transfers (NEFT/IMPS), UPI payments (Google Pay, PhonePe, Paytm), and major Credit/Debit cards. Booking requires a 30% advance deposit, with the remaining balance due upon arrival.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3 class="faq-question">Do you offer emergency support during the trip?</h3>
+            <div class="faq-icon-wrapper">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </div>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              Absolutely. We provide 24/7 telephonic and on-ground emergency support. Our drivers are trained in route mechanics, and we maintain connections with local health clinics and administrative offices along all routes to handle unforeseen situations smoothly.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-cta" id="contact" style="background-color: var(--color-primary); color: var(--color-white); padding: 100px 0; text-align: center; position: relative;">
+
+    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 400px; height: 400px; opacity: 0.05; pointer-events: none; fill: var(--color-white);">
+      <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="0.5" stroke-dasharray="2,2"/>
+      <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="0.5"/>
+      <path d="M50 5 L53 40 L50 45 L47 40 Z" />
+      <path d="M50 95 L53 60 L50 55 L47 60 Z" />
+      <path d="M95 50 L60 53 L55 50 L60 47 Z" />
+      <path d="M5 50 L40 53 L45 50 L40 47 Z" />
+      <circle cx="50" cy="50" r="2" fill="currentColor"/>
+    </svg>
+    <div class="container fade-in-up" style="position: relative; z-index: 2; max-width: 800px; margin: 0 auto;">
+      <span class="section-label" style="color: var(--color-accent);">Begin Your Adventure</span>
+      <h2 style="font-family: var(--font-display); font-size: 3rem; color: var(--color-white); margin: 15px 0 25px 0; line-height: 1.2;">Ready to Discover Tripura?</h2>
+      <p style="font-size: 1.25rem; color: var(--color-light-card); margin-bottom: 30px; line-height: 1.6;">Whether you want to customize an itinerary, book local cabs, or reserve handpicked stays, our Agartala-based local experts are here to design the trip of a lifetime.</p>
+
+      <div style="display: flex; justify-content: center; gap: 30px; margin-bottom: 35px; color: var(--color-white); font-weight: 500; font-size: 1.05rem; flex-wrap: wrap;">
+        <span style="display: inline-flex; align-items: center; gap: 8px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+          200+ Satisfied Customers
+        </span>
+        <span style="display: inline-flex; align-items: center; gap: 8px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+          Government Approved Tour Operator
+        </span>
+      </div>
+
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <a href="book.html" class="btn btn-primary">Plan Your Trip Now</a>
+        <a href="https://wa.me/919436489095" class="btn btn-outline-white" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px;">
+          <svg viewBox="0 0 448 512" style="width: 20px; height: 20px; fill: currentColor;">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L3 480l112.5-29.5c32.9 17.9 69.8 27.3 108.2 27.3h.1c122.3 0 222.1-99.6 222.1-222 0-59.3-23-115.1-65-117.1zM223.9 445.5c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.7-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+          </svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="find-us" id="find-us">
+    <div class="map-header-container">
+      <h2 class="section-title">📍 We're Right Here</h2>
+      <a href="https://maps.google.com/?q=Ramnagar,+Agartala,+Tripura" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary map-directions-btn">Get Directions</a>
+    </div>
+
+    <div class="map-wrapper">
+
+      <iframe class="map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14750.123456789!2d91.2767!3d23.8315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3753f6cc5b02e145%3A0x6e5b6e5b6e5b6e5b!2sRamnagar%2C%20Agartala%2C%20Tripura!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div>
+          <div class="footer-logo">
+            <img src="icons/logo.png" alt="Rajmala Tours and Travels Logo" class="footer-brand-logo">
+          </div>
+          <p class="footer-tagline">Your trusted local guide to Tripura.</p>
+
+          <a href="https://wa.me/919436489095" class="whatsapp-chat-btn">
+            <svg viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Our Services</h3>
+          <ul class="footer-links">
+            <li><a href="#services">Family Tours</a></li>
+            <li><a href="#services">Solo Travel</a></li>
+            <li><a href="#services">Couples Tours</a></li>
+            <li><a href="#services">Cab Booking</a></li>
+            <li><a href="#services">Hotel Booking</a></li>
+            <li><a href="#services">Cultural Tours</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Stay Connected</h3>
+          <p class="footer-newsletter-text">Subscribe for travel tips and custom guides around Tripura.</p>
+          <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+            <input class="newsletter-input" type="email" placeholder="Your email address" required aria-label="Email Address">
+            <button class="newsletter-submit-btn" type="submit">Subscribe</button>
+          </form>
+
+          <div class="footer-socials">
+
+            <a href="https://facebook.com" class="footer-social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+            </a>
+            <a href="https://instagram.com" class="footer-social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/919436489095" class="footer-social-btn" aria-label="WhatsApp">
+              <svg viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+            </a>
+            <a href="https://youtube.com" class="footer-social-btn" aria-label="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M23.498 6.163c-.272-1.022-1.074-1.826-2.099-2.098C19.539 3.5 12 3.5 12 3.5s-7.54 0-9.399.565c-1.025.272-1.827 1.076-2.1 2.098C0 8.024 0 12 0 12s0 3.976.501 5.837c.273 1.022 1.075 1.826 2.1 2.098C4.46 20.5 12 20.5 12 20.5s7.54 0 9.399-.565c1.025-.272 1.827-1.076 2.1-2.098C24 15.976 24 12 24 12s0-3.976-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+
+          &copy; 2025 Rajmala Tours and Travels. All rights reserved.
+        </div>
+        <div>
+          Made with ❤️ in Agartala, Tripura
+        </div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms and Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919436489095" class="whatsapp-floating" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+  </a>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24">
+      <path d="M5 12h14M12 5l7 7-7 7"/>
+    </svg>
+  </button>
+
+  <script>
+
+    const WEB3FORMS_ACCESS_KEY = "7caab7fc-b01a-49b6-b263-300854251e74";
+
+    document.addEventListener('DOMContentLoaded', () => {
+
+      const navToggle = document.getElementById('nav-toggle');
+      const navMenu = document.getElementById('nav-menu');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      navToggle.addEventListener('click', () => {
+        navToggle.classList.toggle('open');
+        navMenu.classList.toggle('open');
+      });
+
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          navToggle.classList.remove('open');
+          navMenu.classList.remove('open');
+        });
+      });
+
+      const navbar = document.getElementById('navbar');
+      const backToTop = document.getElementById('back-to-top');
+
+      window.addEventListener('scroll', () => {
+
+        if (window.scrollY > 50) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+
+        if (window.scrollY > 400) {
+          backToTop.classList.add('visible');
+        } else {
+          backToTop.classList.remove('visible');
+        }
+      });
+
+      backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      const heroBg = document.getElementById('hero-bg');
+      window.addEventListener('scroll', () => {
+        const scrolled = window.pageYOffset;
+
+        if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+          heroBg.style.transform = `translateY(${scrolled * 0.3}px)`;
+        }
+      });
+
+      const fadeElements = document.querySelectorAll('.fade-in-up');
+      const fadeObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            fadeObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      fadeElements.forEach(el => fadeObserver.observe(el));
+
+      const sections = document.querySelectorAll('section, header');
+      const navMenuItems = document.querySelectorAll('.nav-menu .nav-item');
+      const indicatorBlob = document.getElementById('nav-indicator-blob');
+
+      const activeObserverOptions = {
+        root: null,
+        rootMargin: '-20% 0px -60% 0px',
+        threshold: 0
+      };
+
+      const activeObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const activeId = entry.target.getAttribute('id');
+            updateActiveNavIndicator(activeId);
+          }
+        });
+      }, activeObserverOptions);
+
+      sections.forEach(sec => activeObserver.observe(sec));
+
+      function updateActiveNavIndicator(id) {
+        let activeLink = null;
+        navMenuItems.forEach(item => {
+          const link = item.querySelector('.nav-link');
+          if (link) {
+            const href = link.getAttribute('href');
+            const isMatch = href.startsWith('#') && href.substring(1) === id;
+            if (isMatch) {
+              link.classList.add('active');
+              activeLink = link;
+            } else {
+              link.classList.remove('active');
+            }
+          }
+        });
+
+        if (activeLink && indicatorBlob && navMenu) {
+          const rectLink = activeLink.getBoundingClientRect();
+          const rectMenu = navMenu.getBoundingClientRect();
+
+          indicatorBlob.style.left = `${rectLink.left - rectMenu.left}px`;
+          indicatorBlob.style.top = `${rectLink.top - rectMenu.top}px`;
+          indicatorBlob.style.width = `${rectLink.width}px`;
+          indicatorBlob.style.height = `${rectLink.height}px`;
+          indicatorBlob.style.opacity = '1';
+        } else if (indicatorBlob) {
+          indicatorBlob.style.opacity = '0';
+        }
+      }
+
+      window.addEventListener('resize', () => {
+
+        const activeSection = Array.from(sections).find(sec => {
+          const rect = sec.getBoundingClientRect();
+          return rect.top >= 0 && rect.top <= window.innerHeight * 0.5;
+        });
+        if (activeSection) {
+          updateActiveNavIndicator(activeSection.getAttribute('id'));
+        }
+      });
+
+      const stats = document.querySelectorAll('.stat-number');
+      let statsAnimated = false;
+
+      const statObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !statsAnimated) {
+            animateStats();
+            statsAnimated = true;
+            statObserver.disconnect();
+          }
+        });
+      }, { threshold: 0.5 });
+
+      const trustBar = document.getElementById('trust-bar');
+      if (trustBar) statObserver.observe(trustBar);
+
+      function animateStats() {
+        const isReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        stats.forEach(stat => {
+          const target = parseInt(stat.getAttribute('data-target'));
+
+          if (isReduced) {
+            stat.textContent = target === 7 ? target : target === 100 ? target + '%' : target + '+';
+            return;
+          }
+
+          const duration = 2000;
+          const stepTime = Math.max(Math.floor(duration / target), 15);
+          let start = 0;
+
+          const counter = setInterval(() => {
+            start += Math.ceil(target / 40);
+            if (start >= target) {
+              start = target;
+              clearInterval(counter);
+            }
+
+            if (target === 7) {
+              stat.textContent = start;
+            } else if (target === 100) {
+              stat.textContent = start + '%';
+            } else {
+              stat.textContent = start + '+';
+            }
+          }, stepTime);
+        });
+      }
+
+      const openModalButtons = document.querySelectorAll('.open-modal-btn');
+      const closeModalButtons = document.querySelectorAll('.modal-close-btn');
+      const modals = document.querySelectorAll('.modal-overlay');
+      const modalEnquiryButtons = document.querySelectorAll('.modal-enquire-btn');
+
+      const contactModal = document.getElementById('contact-modal');
+      const closeContactModal = document.getElementById('close-contact-modal');
+      const modalContactForm = document.getElementById('modal-contact-form');
+      const modalSuccessAlert = document.getElementById('modal-success-alert');
+      const modalSelectService = document.getElementById('modal-select-service');
+      const modalMessageArea = document.getElementById('modal-message');
+
+      const serviceCards = document.querySelectorAll('.service-card:not(.coming-soon-card)');
+      serviceCards.forEach(card => {
+        card.addEventListener('click', () => {
+          const title = card.querySelector('.service-title').textContent.trim();
+          openGlobalContactModal(title);
+        });
+      });
+
+      const statePills = document.querySelectorAll('.state-pill');
+      statePills.forEach(pill => {
+        pill.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const serviceName = pill.getAttribute('data-service');
+          const destinationName = pill.textContent.trim();
+          openGlobalContactModal(serviceName, `Hi! I'm planning a trip to Tripura and would love to visit ${destinationName}. Please get in touch.`);
+        });
+      });
+
+      function openGlobalContactModal(serviceName, customMessage = '') {
+        if (contactModal) {
+          contactModal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+          if (modalSelectService && serviceName) {
+            modalSelectService.value = serviceName;
+          }
+          if (modalMessageArea) {
+            modalMessageArea.value = customMessage ? customMessage : `Hi! I'm interested in the "${serviceName}" service. Please share details, packages, and pricing options.`;
+          }
+        }
+      }
+
+      openModalButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const modalId = btn.getAttribute('data-modal');
+          const targetModal = document.getElementById(modalId);
+          if (targetModal) {
+            targetModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+          }
+        });
+      });
+
+      const closeModal = (modal) => {
+        if (modal) {
+          modal.classList.remove('active');
+          document.body.style.overflow = '';
+        }
+      };
+
+      closeModalButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          closeModal(btn.closest('.modal-overlay'));
+        });
+      });
+
+      if (closeContactModal) {
+        closeContactModal.addEventListener('click', () => {
+          closeModal(contactModal);
+        });
+      }
+
+      modals.forEach(modal => {
+        modal.addEventListener('click', (e) => {
+
+          if (e.target === modal) {
+            closeModal(modal);
+          }
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          const activeModal = document.querySelector('.modal-overlay.active');
+          if (activeModal) closeModal(activeModal);
+        }
+      });
+
+      modalEnquiryButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const pkgName = btn.getAttribute('data-package');
+          window.location.href = `book.html?package=${encodeURIComponent(pkgName)}`;
+        });
+      });
+
+      if (modalContactForm) {
+        modalContactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          let isValid = true;
+          const formGroups = modalContactForm.querySelectorAll('.form-group');
+
+          formGroups.forEach(group => {
+            const input = group.querySelector('.form-control');
+            if (!input) return;
+            const errorMsg = group.querySelector('.form-error-msg');
+            let inputValid = true;
+
+            if (input.hasAttribute('required') && !input.value.trim()) {
+              inputValid = false;
+              if (errorMsg) errorMsg.textContent = "This field is required";
+            }
+            else if (input.type === 'email' && input.value.trim()) {
+              const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+              if (!emailRegex.test(input.value.trim())) {
+                inputValid = false;
+                if (errorMsg) errorMsg.textContent = "Enter a valid email address";
+              }
+            }
+            else if (input.id === 'modal-phone-number' && input.value.trim()) {
+              const cleaned = input.value.replace(/\D/g, '');
+              if (cleaned.length < 10) {
+                inputValid = false;
+                if (errorMsg) errorMsg.textContent = "Phone must be at least 10 digits";
+              }
+            }
+            else if (input.id === 'modal-travelers-count' && input.value) {
+              const val = parseInt(input.value);
+              if (isNaN(val) || val < 1) {
+                inputValid = false;
+                if (errorMsg) errorMsg.textContent = "Must be 1 or more travelers";
+              }
+            }
+
+            if (!inputValid) {
+              group.classList.add('invalid');
+              isValid = false;
+            } else {
+              group.classList.remove('invalid');
+            }
+
+            input.addEventListener('input', () => {
+              group.classList.remove('invalid');
+            });
+          });
+
+          if (isValid) {
+            if (WEB3FORMS_ACCESS_KEY === "YOUR_ACCESS_KEY_HERE" || !WEB3FORMS_ACCESS_KEY) {
+              alert("Setup Required: Please get a free Web3Forms Access Key from https://web3forms.com/ and set it as the WEB3FORMS_ACCESS_KEY variable in this page's script to receive submissions via email.");
+              return;
+            }
+
+            const nameVal = document.getElementById('modal-full-name').value.trim();
+            const phoneVal = document.getElementById('modal-phone-number').value.trim();
+            const emailVal = document.getElementById('modal-email-address').value.trim();
+            const serviceSelect = document.getElementById('modal-select-service');
+            const serviceVal = serviceSelect.value;
+            const travelDateVal = document.getElementById('modal-travel-date').value || 'Not specified';
+            const travelersVal = document.getElementById('modal-travelers-count').value;
+            const messageVal = document.getElementById('modal-message').value.trim();
+
+            const submitBtn = modalContactForm.querySelector('.form-submit-btn') || modalContactForm.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn ? submitBtn.innerHTML : 'Submit';
+            if (submitBtn) {
+              submitBtn.disabled = true;
+              submitBtn.innerHTML = 'Sending...';
+            }
+
+            const payload = {
+              access_key: WEB3FORMS_ACCESS_KEY,
+              subject: `New Service Enquiry from ${nameVal}`,
+              from_name: "Rajmala Tours Website (Modal)",
+              name: nameVal,
+              email: emailVal,
+              phone: phoneVal,
+              service: serviceVal,
+              travel_date: travelDateVal,
+              travelers: travelersVal,
+              message: messageVal
+            };
+
+            fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+              },
+              body: JSON.stringify(payload)
+            })
+            .then(async (response) => {
+              let json = await response.json();
+              if (response.status == 200) {
+                modalContactForm.style.display = 'none';
+                if (modalSuccessAlert) {
+                  modalSuccessAlert.style.display = 'block';
+                }
+                setTimeout(() => {
+                  closeModal(contactModal);
+                  modalContactForm.reset();
+                  modalContactForm.style.display = 'block';
+                  if (modalSuccessAlert) modalSuccessAlert.style.display = 'none';
+                }, 3000);
+              } else {
+                console.log(response);
+                alert(json.message || "Something went wrong. Please try again.");
+              }
+            })
+            .catch(error => {
+              console.log(error);
+              alert("Form submission failed. Please check your internet connection and try again.");
+            })
+            .then(() => {
+              if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnText;
+              }
+            });
+          }
+        });
+      }
+
+      const galleryItems = document.querySelectorAll('.gallery-item');
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const lightboxClose = document.getElementById('lightbox-close');
+      const lightboxPrev = document.getElementById('lightbox-prev');
+      const lightboxNext = document.getElementById('lightbox-next');
+
+      let currentGalleryIndex = 0;
+
+      const showLightboxImage = (index) => {
+        if (index < 0) index = galleryItems.length - 1;
+        if (index >= galleryItems.length) index = 0;
+
+        currentGalleryIndex = index;
+        const targetItem = galleryItems[index];
+        const fullSrc = targetItem.getAttribute('data-src');
+        const captionText = targetItem.getAttribute('data-caption');
+
+        lightboxImg.src = fullSrc;
+        lightboxCaption.textContent = captionText;
+      };
+
+      galleryItems.forEach((item, index) => {
+        item.addEventListener('click', () => {
+          showLightboxImage(index);
+          lightbox.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      const closeLightbox = () => {
+        lightbox.classList.remove('active');
+        document.body.style.overflow = '';
+      };
+
+      lightboxClose.addEventListener('click', closeLightbox);
+
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox || e.target.classList.contains('lightbox-content-wrapper')) {
+          closeLightbox();
+        }
+      });
+
+      lightboxPrev.addEventListener('click', (e) => {
+        e.stopPropagation();
+        showLightboxImage(currentGalleryIndex - 1);
+      });
+
+      lightboxNext.addEventListener('click', (e) => {
+        e.stopPropagation();
+        showLightboxImage(currentGalleryIndex + 1);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (lightbox.classList.contains('active')) {
+          if (e.key === 'ArrowLeft') {
+            showLightboxImage(currentGalleryIndex - 1);
+          } else if (e.key === 'ArrowRight') {
+            showLightboxImage(currentGalleryIndex + 1);
+          } else if (e.key === 'Escape') {
+            closeLightbox();
+          }
+        }
+      });
+
+      const carouselTrack = document.getElementById('carousel-track');
+      const testimonialCards = document.querySelectorAll('.testimonial-card');
+      const carouselPrev = document.getElementById('carousel-prev');
+      const carouselNext = document.getElementById('carousel-next');
+      const dotsContainer = document.getElementById('carousel-dots');
+
+      let currentSlide = 0;
+      let carouselInterval;
+      const totalSlides = testimonialCards.length;
+
+      if (carouselTrack) {
+        carouselTrack.style.width = `${totalSlides * 100}%`;
+      }
+      testimonialCards.forEach(card => {
+        card.style.width = `${100 / totalSlides}%`;
+      });
+
+      if (dotsContainer) {
+        dotsContainer.innerHTML = '';
+        for (let i = 0; i < totalSlides; i++) {
+          const dot = document.createElement('span');
+          dot.className = 'dot' + (i === 0 ? ' active' : '');
+          dot.setAttribute('data-index', i);
+          dotsContainer.appendChild(dot);
+        }
+      }
+      const dots = document.querySelectorAll('.dot');
+
+      const updateCarousel = (index) => {
+        if (index < 0) index = totalSlides - 1;
+        if (index >= totalSlides) index = 0;
+
+        currentSlide = index;
+
+        if (carouselTrack) {
+          carouselTrack.style.transform = `translateX(-${currentSlide * (100 / totalSlides)}%)`;
+        }
+
+        dots.forEach((dot, idx) => {
+          if (idx === currentSlide) {
+            dot.classList.add('active');
+          } else {
+            dot.classList.remove('active');
+          }
+        });
+      };
+
+      const startAutoPlay = () => {
+        if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+          carouselInterval = setInterval(() => {
+            updateCarousel(currentSlide + 1);
+          }, 4000);
+        }
+      };
+
+      const stopAutoPlay = () => {
+        clearInterval(carouselInterval);
+      };
+
+      carouselPrev.addEventListener('click', () => {
+        updateCarousel(currentSlide - 1);
+        stopAutoPlay();
+        startAutoPlay();
+      });
+
+      carouselNext.addEventListener('click', () => {
+        updateCarousel(currentSlide + 1);
+        stopAutoPlay();
+        startAutoPlay();
+      });
+
+      dots.forEach(dot => {
+        dot.addEventListener('click', () => {
+          const idx = parseInt(dot.getAttribute('data-index'));
+          updateCarousel(idx);
+          stopAutoPlay();
+          startAutoPlay();
+        });
+      });
+
+      const carouselArea = document.getElementById('testimonials-carousel');
+      carouselArea.addEventListener('mouseenter', stopAutoPlay);
+      carouselArea.addEventListener('mouseleave', startAutoPlay);
+
+      startAutoPlay();
+
+      const faqItems = document.querySelectorAll('.faq-item');
+
+      faqItems.forEach(item => {
+        const header = item.querySelector('.faq-header');
+
+        header.addEventListener('click', () => {
+          const isOpen = item.classList.contains('active');
+
+          faqItems.forEach(otherItem => {
+            otherItem.classList.remove('active');
+            const body = otherItem.querySelector('.faq-body');
+            body.style.maxHeight = null;
+          });
+
+          if (!isOpen) {
+            item.classList.add('active');
+            const body = item.querySelector('.faq-body');
+            body.style.maxHeight = body.scrollHeight + 'px';
+          }
+        });
+      });
+
+    });
+  </script>
+</body>
+</html>

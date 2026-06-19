@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Custom Tripura Tour — Rajmala Tours & Travels</title>
+  <meta name="description" content="Book your custom Tripura tour package, cabs, and hotels with Rajmala Tours and Travels. Customized itineraries designed by local experts.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --color-primary: #0D241C;
+      --color-accent: #C99A45;
+      --color-light-card: #F4EFE6;
+      --color-bg: #FAF8F5;
+      --color-charcoal: #2C3531;
+      --color-white: #FFFFFF;
+      --color-muted: #626C68;
+      --color-shadow: rgba(13, 36, 28, 0.08);
+
+      --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+      --radius: 12px;
+      --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--color-bg);
+      color: var(--color-charcoal);
+      font-family: var(--font-body);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--color-primary);
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    button {
+      font-family: var(--font-body);
+      cursor: pointer;
+      border: none;
+      background: none;
+      transition: var(--transition);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-label {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--color-accent);
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+    }
+
+    .btn-primary:hover {
+      background-color: #dfb35e;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(201, 154, 69, 0.3);
+    }
+
+    .btn-outline-primary {
+      border: 2px solid var(--color-primary);
+      color: var(--color-primary);
+    }
+
+    .btn-outline-primary:hover {
+      background-color: var(--color-primary);
+      color: var(--color-white);
+      transform: translateY(-2px);
+    }
+
+    .navbar {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 92%;
+      max-width: 1120px;
+      height: 70px;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      background: rgba(13, 36, 28, 0.75);
+      backdrop-filter: blur(16px) saturate(190%);
+      -webkit-backdrop-filter: blur(16px) saturate(190%);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 100px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+      padding: 0 16px;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .navbar.scrolled {
+      top: 12px;
+      height: 60px;
+      background: rgba(13, 36, 28, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 12px 40px rgba(13, 36, 28, 0.2);
+    }
+
+    .navbar-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      margin-right: 24px;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      height: 42px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 10px;
+      transition: transform 0.3s ease, filter 0.4s ease;
+    }
+
+    .brand-logo:hover {
+      transform: scale(1.08);
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-shrink: 0;
+    }
+
+    .nav-link {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--color-white);
+      opacity: 0.85;
+      padding: 8px 12px;
+      display: inline-block;
+      transition: var(--transition);
+    }
+
+    .nav-link:hover {
+      opacity: 1;
+      color: var(--color-accent);
+    }
+
+    .navbar-cta-btn .btn-primary {
+      padding: 10px 24px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      background-color: var(--color-accent);
+      color: var(--color-primary) !important;
+      border: 2px solid var(--color-primary);
+      box-shadow: 0 4px 12px rgba(13, 36, 28, 0.15);
+    }
+
+    .navbar-cta-btn .btn-primary:hover {
+      background-color: var(--color-primary);
+      color: var(--color-accent) !important;
+      border-color: var(--color-accent);
+      box-shadow: 0 6px 18px rgba(13, 36, 28, 0.25);
+      transform: translateY(-2px);
+    }
+
+    .navbar-cta-btn .btn-primary:focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 30px;
+      height: 21px;
+      z-index: 1001;
+    }
+
+    .nav-toggle span {
+      display: block;
+      height: 3px;
+      width: 100%;
+      background-color: var(--color-white);
+      border-radius: 3px;
+      transition: var(--transition);
+    }
+
+    .nav-toggle.open span:nth-child(1) {
+      transform: translateY(9px) rotate(45deg);
+    }
+
+    .nav-toggle.open span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav-toggle.open span:nth-child(3) {
+      transform: translateY(-9px) rotate(-45deg);
+    }
+
+    .page-header {
+      padding: 150px 0 60px 0;
+      background: linear-gradient(180deg, var(--color-primary) 0%, rgba(13, 36, 28, 0.95) 100%);
+      color: var(--color-white);
+      text-align: center;
+    }
+
+    .page-title {
+      font-size: 3rem;
+      color: var(--color-white);
+      margin-bottom: 16px;
+    }
+
+    .page-subtitle {
+      font-size: 1.15rem;
+      color: var(--color-light-card);
+      max-width: 600px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+
+    .booking {
+      padding: 80px 0;
+      flex-grow: 1;
+    }
+
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .booking-info-block {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .booking-info-headline {
+      font-size: 2.2rem;
+      margin-bottom: 24px;
+    }
+
+    .booking-feature-list {
+      margin: 30px 0;
+    }
+
+    .booking-feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .booking-feature-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--color-light-card);
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .booking-feature-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 2.2;
+    }
+
+    .booking-feature-text h4 {
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--color-primary);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .booking-feature-text p {
+      font-size: 0.9rem;
+      color: var(--color-muted);
+      margin-bottom: 0;
+      line-height: 1.5;
+    }
+
+    .booking-form-card {
+      background-color: var(--color-white);
+      padding: 50px 40px;
+      border-radius: var(--radius);
+      box-shadow: 0 15px 40px var(--color-shadow);
+      border: 1px solid rgba(13, 36, 28, 0.05);
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin-bottom: 8px;
+    }
+
+    .form-control {
+      width: 100%;
+      height: 52px;
+      padding: 0 20px;
+      background-color: #F8F9FA;
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 8px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--color-charcoal);
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--color-accent);
+      background-color: var(--color-white);
+      box-shadow: 0 4px 12px rgba(201, 154, 69, 0.08);
+    }
+
+    select.form-control {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%232C3531' stroke-width='2.5'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19.5 8.25l-7.5 7.5-7.5-7.5'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 20px center;
+      background-size: 14px;
+    }
+
+    textarea.form-control {
+      height: 130px;
+      padding: 15px 20px;
+      resize: vertical;
+    }
+
+    .form-error-msg {
+      font-size: 0.75rem;
+      color: #d32f2f;
+      position: absolute;
+      bottom: -18px;
+      left: 2px;
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .form-group.invalid .form-control {
+      border-color: #d32f2f;
+      background-color: #fdf2f2;
+    }
+
+    .form-group.invalid .form-error-msg {
+      opacity: 1;
+    }
+
+    .form-submit-btn {
+      width: 100%;
+      height: 54px;
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 4px 15px rgba(201, 154, 69, 0.2);
+    }
+
+    .form-submit-btn svg {
+      width: 16px;
+      height: 16px;
+      stroke-width: 2.5;
+    }
+
+    .form-submit-btn:hover {
+      background-color: #dfb35e;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(201, 154, 69, 0.35);
+    }
+
+    .form-success-alert {
+      display: none;
+      background-color: #e8f5e9;
+      color: #2e7d32;
+      border: 1px solid #c8e6c9;
+      border-radius: 8px;
+      padding: 18px 24px;
+      text-align: center;
+      margin-top: 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .footer {
+      background-color: var(--color-primary);
+      color: var(--color-light-card);
+      padding: 80px 0 30px 0;
+      position: relative;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.8fr 1fr 1.2fr;
+      gap: 50px;
+      margin-bottom: 60px;
+    }
+
+    .footer-logo {
+      margin-bottom: 20px;
+      display: inline-block;
+    }
+
+    .footer-brand-logo {
+      height: 72px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 14px;
+      transition: transform 0.3s ease;
+    }
+
+    .footer-brand-logo:hover {
+      transform: scale(1.08);
+    }
+
+    .footer-tagline {
+      font-size: 0.95rem;
+      opacity: 0.8;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    .whatsapp-chat-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #25d366;
+      color: var(--color-white);
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 10px rgba(37, 211, 102, 0.25);
+    }
+
+    .whatsapp-chat-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .whatsapp-chat-btn:hover {
+      background-color: #20ba59;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(37, 211, 102, 0.35);
+    }
+
+    .footer-col-title {
+      font-size: 1.15rem;
+      color: var(--color-white);
+      margin-bottom: 24px;
+      position: relative;
+      padding-bottom: 10px;
+    }
+
+    .footer-col-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 30px;
+      height: 2px;
+      background-color: var(--color-accent);
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      font-size: 0.95rem;
+      opacity: 0.8;
+      display: inline-block;
+    }
+
+    .footer-links a:hover {
+      opacity: 1;
+      color: var(--color-accent);
+      transform: translateX(4px);
+    }
+
+    .footer-newsletter-text {
+      font-size: 0.9rem;
+      opacity: 0.8;
+      margin-bottom: 20px;
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .newsletter-input {
+      flex-grow: 1;
+      height: 48px;
+      padding: 0 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(250,250,247,0.15);
+      background-color: rgba(250,250,247,0.06);
+      color: var(--color-white);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+    }
+
+    .newsletter-input:focus {
+      outline: none;
+      border-color: var(--color-accent);
+      background-color: rgba(250,250,247,0.1);
+    }
+
+    .newsletter-submit-btn {
+      height: 48px;
+      padding: 0 20px;
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .newsletter-submit-btn:hover {
+      background-color: #dfb35e;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 12px;
+    }
+
+    .footer-social-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: rgba(250,250,247,0.06);
+      color: var(--color-light-card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .footer-social-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .footer-social-btn:hover {
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      transform: translateY(-2px);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(250,250,247,0.1);
+      padding-top: 30px;
+      margin-top: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-bottom-links a:hover {
+      color: var(--color-accent);
+    }
+
+    .whatsapp-floating {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-color: #25d366;
+      color: var(--color-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+      z-index: 990;
+      transition: var(--transition);
+    }
+
+    .whatsapp-floating svg {
+      width: 32px;
+      height: 32px;
+      fill: currentColor;
+    }
+
+    .whatsapp-floating:hover {
+      transform: scale(1.1);
+      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 105px;
+      right: 30px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--color-primary);
+      color: var(--color-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      z-index: 989;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+      border: 1px solid rgba(250,250,247,0.1);
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .back-to-top svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transform: rotate(-90deg);
+    }
+
+    .back-to-top:hover {
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      transform: translateY(-3px);
+    }
+
+    @media (max-width: 992px) {
+      .navbar {
+        height: 75px;
+      }
+      .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .page-title {
+        font-size: 2.3rem;
+      }
+
+      .nav-toggle {
+        display: flex;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--color-primary);
+        flex-direction: column;
+        justify-content: center;
+        gap: 24px;
+        transition: right 0.4s cubic-bezier(0.77, 0.2, 0.05, 1.0);
+        z-index: 1000;
+        padding: 40px;
+      }
+
+      .nav-menu.open {
+        right: 0;
+      }
+
+      .nav-link {
+        font-size: 1.4rem;
+      }
+
+      .form-grid-2 {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .booking-form-card {
+        padding: 30px 20px;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo-container">
+        <img src="icons/logo.png" alt="Rajmala Tours and Travels Logo" class="brand-logo">
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html#hero" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="index.html#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="index.html#services" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="index.html#packages" class="nav-link">Packages</a></li>
+        <li class="nav-item"><a href="index.html#gallery" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item navbar-cta-btn">
+          <a href="book.html" class="btn btn-primary">Book Now</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="section-label">Tailored Bookings</span>
+      <h1 class="page-title">Book Your Adventure</h1>
+      <p class="page-subtitle">Reserve a custom package, private tour cab, or verified stays. Let's make your Tripura dream trip a reality.</p>
+    </div>
+  </header>
+
+  <section class="booking" id="booking">
+    <div class="container">
+      <div class="booking-grid">
+
+        <div class="booking-info-block">
+          <span class="section-label">Plan Details</span>
+          <h2 class="booking-info-headline">Why Book With Us?</h2>
+          <p>We are native travel operators based in Agartala, Tripura, with over a decade of hands-on experience guiding trips across Tripura. When you fill out a booking request, we customize every single detail of the journey around your schedule and interests.</p>
+
+          <div class="booking-feature-list">
+
+            <div class="booking-feature-item">
+              <div class="booking-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
+                  <circle cx="7" cy="17" r="2"/>
+                  <path d="M9 17h6"/>
+                  <circle cx="17" cy="17" r="2"/>
+                </svg>
+              </div>
+              <div class="booking-feature-text">
+                <h4>Experienced State Drivers</h4>
+                <p>Reliable, safe, air-conditioned cabs with English/Hindi-speaking drivers who understand tricky mountain routes.</p>
+              </div>
+            </div>
+
+            <div class="booking-feature-item">
+              <div class="booking-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 17V7a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v10"/>
+                  <path d="M18 17v4"/>
+                  <path d="M6 17v4"/>
+                  <path d="M2 17h20"/>
+                  <circle cx="8" cy="10" r="2"/>
+                  <path d="M12 12h6"/>
+                </svg>
+              </div>
+              <div class="booking-feature-text">
+                <h4>Vetted Stays & Homestays</h4>
+                <p>From serene luxury hill resorts to cozy local homestays that give you a taste of traditional hospitality.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-form-card">
+          <form id="booking-form" novalidate>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="full-name">Full Name *</label>
+                <input class="form-control" type="text" id="full-name" required placeholder="John Doe">
+                <span class="form-error-msg">Please enter your name</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="phone-number">Phone Number *</label>
+                <input class="form-control" type="tel" id="phone-number" required placeholder="10-digit mobile number">
+                <span class="form-error-msg">Enter a valid 10-digit number</span>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="email-address">Email Address *</label>
+                <input class="form-control" type="email" id="email-address" required placeholder="johndoe@email.com">
+                <span class="form-error-msg">Enter a valid email address</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="select-service">Select Package/Service *</label>
+                <select class="form-control" id="select-service" required>
+                  <option value="" disabled selected>Choose option</option>
+                  <optgroup label="Tour Packages">
+                    <option value="Tripura Tour Package (3N/4D)">Tripura Tour Package (3N/4D)</option>
+                    <option value="Tripura Tour Package (5N/6D)">Tripura Tour Package (5N/6D)</option>
+                    <option value="Tripura Tour Package (6N/7D)">Tripura Tour Package (6N/7D)</option>
+                    <option value="Tripura Tour Package (7N/8D)">Tripura Tour Package (7N/8D)</option>
+                  </optgroup>
+                  <optgroup label="Custom Guide Services">
+                    <option value="Family Travel Packages">Family Travel Packages</option>
+                    <option value="Solo Travel">Solo Travel</option>
+                    <option value="Honeymoon and Couples Tours">Honeymoon and Couples Tours</option>
+                    <option value="Private Cab Booking">Private Cab Booking</option>
+                    <option value="Hotel Booking">Hotel Booking</option>
+                    <option value="Photography and Birding Tours">Photography and Birding Tours</option>
+                    <option value="Festival and Cultural Tours">Festival and Cultural Tours</option>
+                  </optgroup>
+                </select>
+                <span class="form-error-msg">Please select an option</span>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="travel-date">Preferred Travel Date</label>
+                <input class="form-control" type="date" id="travel-date">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="travelers-count">Number of Travelers *</label>
+                <input class="form-control" type="number" id="travelers-count" min="1" required placeholder="1">
+                <span class="form-error-msg">Must be 1 or more</span>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="accommodation">Hotel Preference</label>
+                <select class="form-control" id="accommodation">
+                  <option value="not-needed">No Hotel Needed (Only Cabs/Guide)</option>
+                  <option value="budget">Comfort Homestays & Guesthouses</option>
+                  <option value="standard" selected>Standard Hotels (3-Star Category)</option>
+                  <option value="luxury">Luxury Resorts & Heritage Stays</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="cab-option">Private Cab Preference</label>
+                <select class="form-control" id="cab-option">
+                  <option value="none">No Cab Needed (Only Hotel/Guide)</option>
+                  <option value="hatchback">Hatchback AC (Alto/WagonR - Best for 2)</option>
+                  <option value="sedan">Sedan AC (Dzire/Etios - Best for 3-4)</option>
+                  <option value="suv" selected>SUV AC (Innova/Ertiga - Best for Hills)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Custom Needs / Special Requests *</label>
+              <textarea class="form-control" id="message" required placeholder="Let us know if you want to swap days, combine states, add activities, or request a customized itinerary..."></textarea>
+              <span class="form-error-msg">Please add some notes about your plan</span>
+            </div>
+
+            <button class="form-submit-btn" type="submit">
+              Submit Booking Enquiry
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </form>
+
+          <div class="form-success-alert" id="success-alert">
+            Booking request received! We'll send a customized itinerary proposal within 24 hours.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <img src="icons/logo.png" alt="Rajmala Tours and Travels Logo" class="footer-brand-logo">
+          </div>
+          <p class="footer-tagline">Your trusted local guide to Tripura.</p>
+          <a href="https://wa.me/919436489095" class="whatsapp-chat-btn">
+            <svg viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#packages">Packages</a></li>
+            <li><a href="index.html#gallery">Gallery</a></li>
+            <li><a href="index.html#testimonials">Testimonials</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Our Services</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#services">Family Tours</a></li>
+            <li><a href="index.html#services">Solo Travel</a></li>
+            <li><a href="index.html#services">Couples Tours</a></li>
+            <li><a href="index.html#services">Cab Booking</a></li>
+            <li><a href="index.html#services">Hotel Booking</a></li>
+            <li><a href="index.html#services">Cultural Tours</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Stay Connected</h3>
+          <p class="footer-newsletter-text">Subscribe for travel tips and custom guides around Tripura.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+            <input class="newsletter-input" type="email" placeholder="Your email address" required aria-label="Email Address">
+            <button class="newsletter-submit-btn" type="submit">Subscribe</button>
+          </form>
+
+          <div class="footer-socials">
+            <a href="https://facebook.com" class="footer-social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+            </a>
+            <a href="https://instagram.com" class="footer-social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/919436489095" class="footer-social-btn" aria-label="WhatsApp">
+              <svg viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+            </a>
+            <a href="https://youtube.com" class="footer-social-btn" aria-label="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M23.498 6.163c-.272-1.022-1.074-1.826-2.099-2.098C19.539 3.5 12 3.5 12 3.5s-7.54 0-9.399.565c-1.025.272-1.827 1.076-2.1 2.098C0 8.024 0 12 0 12s0 3.976.501 5.837c.273 1.022 1.075 1.826 2.1 2.098C4.46 20.5 12 20.5 12 20.5s7.54 0 9.399-.565c1.025-.272 1.827-1.076 2.1-2.098C24 15.976 24 12 24 12s0-3.976-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2025 Rajmala Tours and Travels. All rights reserved.
+        </div>
+        <div>
+          Made with ❤️ in Agartala, Tripura
+        </div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms and Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919436489095" class="whatsapp-floating" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+  </a>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24">
+      <path d="M5 12h14M12 5l7 7-7 7"/>
+    </svg>
+  </button>
+
+  <script>
+
+    const WEB3FORMS_ACCESS_KEY = "7caab7fc-b01a-49b6-b263-300854251e74";
+
+    document.addEventListener('DOMContentLoaded', () => {
+
+      const navToggle = document.getElementById('nav-toggle');
+      const navMenu = document.getElementById('nav-menu');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      navToggle.addEventListener('click', () => {
+        navToggle.classList.toggle('open');
+        navMenu.classList.toggle('open');
+      });
+
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          navToggle.classList.remove('open');
+          navMenu.classList.remove('open');
+        });
+      });
+
+      const navbar = document.getElementById('navbar');
+      const backToTop = document.getElementById('back-to-top');
+
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+
+        if (window.scrollY > 400) {
+          backToTop.classList.add('visible');
+        } else {
+          backToTop.classList.remove('visible');
+        }
+      });
+
+      backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      const form = document.getElementById('booking-form');
+      const successAlert = document.getElementById('success-alert');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        let isValid = true;
+        const formGroups = form.querySelectorAll('.form-group');
+
+        formGroups.forEach(group => {
+          const input = group.querySelector('.form-control');
+          if (!input) return;
+
+          const errorMsg = group.querySelector('.form-error-msg');
+          let inputValid = true;
+
+          if (input.hasAttribute('required') && !input.value.trim()) {
+            inputValid = false;
+            if (errorMsg) errorMsg.textContent = "This field is required";
+          }
+          else if (input.type === 'email' && input.value.trim()) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(input.value.trim())) {
+              inputValid = false;
+              if (errorMsg) errorMsg.textContent = "Enter a valid email address";
+            }
+          }
+          else if (input.id === 'phone-number' && input.value.trim()) {
+            const cleaned = input.value.replace(/\D/g, '');
+            if (cleaned.length < 10) {
+              inputValid = false;
+              if (errorMsg) errorMsg.textContent = "Phone must be at least 10 digits";
+            }
+          }
+          else if (input.id === 'travelers-count' && input.value) {
+            const val = parseInt(input.value);
+            if (isNaN(val) || val < 1) {
+              inputValid = false;
+              if (errorMsg) errorMsg.textContent = "Must be 1 or more travelers";
+            }
+          }
+          else if (input.id === 'message' && input.value.trim().length < 10) {
+            inputValid = false;
+            if (errorMsg) errorMsg.textContent = "Please add a brief message about your custom request";
+          }
+
+          if (!inputValid) {
+            group.classList.add('invalid');
+            isValid = false;
+          } else {
+            group.classList.remove('invalid');
+          }
+
+          input.addEventListener('input', () => {
+            group.classList.remove('invalid');
+          });
+          if (input.tagName === 'SELECT') {
+            input.addEventListener('change', () => {
+              group.classList.remove('invalid');
+            });
+          }
+        });
+
+        if (isValid) {
+          if (WEB3FORMS_ACCESS_KEY === "YOUR_ACCESS_KEY_HERE" || !WEB3FORMS_ACCESS_KEY) {
+            alert("Setup Required: Please get a free Web3Forms Access Key from https://web3forms.com/ and set it as the WEB3FORMS_ACCESS_KEY variable in this page's script to receive submissions via email.");
+            return;
+          }
+
+          const nameVal = document.getElementById('full-name').value.trim();
+          const phoneVal = document.getElementById('phone-number').value.trim();
+          const emailVal = document.getElementById('email-address').value.trim();
+          const serviceSelect = document.getElementById('select-service');
+          const serviceVal = serviceSelect.value;
+          const travelDateVal = document.getElementById('travel-date').value || 'Not specified';
+          const travelersVal = document.getElementById('travelers-count').value;
+          const accommodationSelect = document.getElementById('accommodation');
+          const accommodationText = accommodationSelect.options[accommodationSelect.selectedIndex].text;
+          const cabSelect = document.getElementById('cab-option');
+          const cabText = cabSelect.options[cabSelect.selectedIndex].text;
+          const messageVal = document.getElementById('message').value.trim();
+
+          const submitBtn = form.querySelector('.form-submit-btn') || form.querySelector('button[type="submit"]');
+          const originalBtnText = submitBtn ? submitBtn.innerHTML : 'Submit';
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = 'Sending...';
+          }
+
+          const payload = {
+            access_key: WEB3FORMS_ACCESS_KEY,
+            subject: `New Booking Request from ${nameVal}`,
+            from_name: "Rajmala Tours Website",
+            name: nameVal,
+            email: emailVal,
+            phone: phoneVal,
+            service: serviceVal,
+            travel_date: travelDateVal,
+            travelers: travelersVal,
+            hotel_category: accommodationText,
+            private_cab: cabText,
+            custom_needs: messageVal
+          };
+
+          fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify(payload)
+          })
+          .then(async (response) => {
+            let json = await response.json();
+            if (response.status == 200) {
+              form.style.display = 'none';
+              successAlert.style.display = 'block';
+            } else {
+              console.log(response);
+              alert(json.message || "Something went wrong. Please try again.");
+            }
+          })
+          .catch(error => {
+            console.log(error);
+            alert("Form submission failed. Please check your internet connection and try again.");
+          })
+          .then(() => {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.innerHTML = originalBtnText;
+            }
+          });
+        }
+      });
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const pkg = urlParams.get('package');
+      if (pkg) {
+        const selectService = document.getElementById('select-service');
+        const msgArea = document.getElementById('message');
+
+        if (msgArea) {
+          msgArea.value = `Hi! I want to book the "${pkg}" tour package. Please share itinerary customisation details, dates, and finalized quotation.`;
+        }
+
+        if (selectService) {
+
+          let found = false;
+
+          for (let option of selectService.options) {
+            if (option.value.toLowerCase() === pkg.toLowerCase()) {
+              option.selected = true;
+              found = true;
+              break;
+            }
+          }
+
+          if (!found) {
+            for (let option of selectService.options) {
+              if (option.value.toLowerCase().includes(pkg.toLowerCase())) {
+                option.selected = true;
+                found = true;
+                break;
+              }
+            }
+          }
+
+          if (!found) {
+            for (let option of selectService.options) {
+              if (option.value.toLowerCase().includes(pkg.split(' ')[0].toLowerCase())) {
+                option.selected = true;
+                break;
+              }
+            }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
