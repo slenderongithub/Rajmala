@@ -736,12 +736,20 @@
 
     @media (max-width: 992px) {
       .navbar {
-        height: 75px;
+        height: 70px;
+        width: 94%;
+        padding: 0 14px;
       }
+
+      .brand-logo {
+        height: 100px;
+      }
+
       .booking-grid {
         grid-template-columns: 1fr;
         gap: 50px;
       }
+
       .footer-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 40px;
@@ -749,8 +757,33 @@
     }
 
     @media (max-width: 768px) {
-      .page-title {
-        font-size: 2.3rem;
+      html {
+        font-size: 15px;
+      }
+
+      .container {
+        padding: 0 20px;
+      }
+
+      .navbar {
+        height: 64px;
+        top: 12px;
+        width: 95%;
+        left: 2.5%;
+        transform: none;
+        border-radius: 60px;
+        padding: 0 12px;
+      }
+
+      .navbar.scrolled {
+        top: 8px;
+        height: 58px;
+        left: 2.5%;
+        transform: none;
+      }
+
+      .brand-logo {
+        height: 90px;
       }
 
       .nav-toggle {
@@ -763,13 +796,17 @@
         right: -100%;
         width: 100%;
         height: 100vh;
+        height: 100dvh;
         background-color: var(--color-primary);
         flex-direction: column;
         justify-content: center;
-        gap: 24px;
+        align-items: center;
+        gap: 20px;
         transition: right 0.4s cubic-bezier(0.77, 0.2, 0.05, 1.0);
         z-index: 1000;
-        padding: 40px;
+        padding: 40px 30px;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
       }
 
       .nav-menu.open {
@@ -777,27 +814,258 @@
       }
 
       .nav-link {
-        font-size: 1.4rem;
+        font-size: 1.3rem;
+        padding: 12px 16px;
+        text-align: center;
+        width: 100%;
+        display: block;
+      }
+
+      .page-header {
+        padding: 120px 0 50px 0;
+      }
+
+      .page-title {
+        font-size: 2.3rem;
+      }
+
+      .page-subtitle {
+        font-size: 1rem;
+      }
+
+      .booking {
+        padding: 50px 0;
+      }
+
+      .booking-info-headline {
+        font-size: 1.8rem;
+        text-align: center;
+      }
+
+      .booking-form-card {
+        padding: 36px 24px;
       }
 
       .form-grid-2 {
         grid-template-columns: 1fr;
         gap: 0;
       }
-    }
 
-    @media (max-width: 480px) {
-      .booking-form-card {
-        padding: 30px 20px;
+      .form-control {
+        height: 50px;
+        font-size: 16px;
       }
+
+      textarea.form-control {
+        height: 120px;
+      }
+
+      .form-group.invalid {
+        margin-bottom: 28px;
+      }
+
+      .footer {
+        padding: 60px 0 24px 0;
+      }
+
       .footer-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
       }
+
       .footer-bottom {
         flex-direction: column;
         text-align: center;
+        gap: 12px;
+      }
+
+      .footer-bottom-links {
+        justify-content: center;
+      }
+
+      .newsletter-form {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .newsletter-input {
+        width: 100%;
+      }
+
+      .newsletter-submit-btn {
+        width: 100%;
+      }
+
+      .whatsapp-floating {
+        bottom: 20px;
+        right: 20px;
+        width: 56px;
+        height: 56px;
+      }
+
+      .whatsapp-floating svg {
+        width: 28px;
+        height: 28px;
+      }
+
+      .back-to-top {
+        bottom: 88px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
       }
     }
+
+    @media (max-width: 480px) {
+      html {
+        font-size: 14px;
+      }
+
+      .container {
+        padding: 0 16px;
+      }
+
+      .navbar {
+        height: 58px;
+        top: 10px;
+        width: 96%;
+        left: 2%;
+        transform: none;
+        padding: 0 10px;
+      }
+
+      .navbar.scrolled {
+        height: 52px;
+        top: 6px;
+        left: 2%;
+        transform: none;
+      }
+
+      .brand-logo {
+        height: 78px;
+      }
+
+      .nav-link {
+        font-size: 1.2rem;
+        padding: 10px 14px;
+      }
+
+      .page-header {
+        padding: 110px 0 40px 0;
+      }
+
+      .page-title {
+        font-size: 1.9rem;
+      }
+
+      .page-subtitle {
+        font-size: 0.9rem;
+      }
+
+      .booking {
+        padding: 40px 0;
+      }
+
+      .booking-info-headline {
+        font-size: 1.6rem;
+      }
+
+      .booking-form-card {
+        padding: 24px 16px;
+      }
+
+      .form-label {
+        font-size: 0.8rem;
+      }
+
+      .form-control {
+        height: 48px;
+        padding: 0 16px;
+        font-size: 16px;
+      }
+
+      textarea.form-control {
+        height: 100px;
+        padding: 12px 16px;
+      }
+
+      .form-submit-btn {
+        height: 50px;
+        font-size: 0.95rem;
+      }
+
+      .footer {
+        padding: 50px 0 20px 0;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .footer-brand-logo {
+        height: 60px;
+      }
+
+      .footer-col-title {
+        font-size: 1rem;
+        margin-bottom: 14px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding-top: 20px;
+        font-size: 0.8rem;
+      }
+
+      .footer-bottom-links {
+        gap: 16px;
+        justify-content: center;
+      }
+
+      .whatsapp-floating {
+        bottom: 16px;
+        right: 16px;
+        width: 52px;
+        height: 52px;
+      }
+
+      .whatsapp-floating svg {
+        width: 26px;
+        height: 26px;
+      }
+
+      .back-to-top {
+        bottom: 78px;
+        right: 16px;
+        width: 38px;
+        height: 38px;
+      }
+
+      .back-to-top svg {
+        width: 16px;
+        height: 16px;
+      }
+    }
+
+    @media (max-height: 500px) and (orientation: landscape) {
+      .page-header {
+        padding: 100px 0 40px 0;
+      }
+
+      .nav-menu.open {
+        overflow-y: auto;
+        justify-content: flex-start;
+        padding-top: 80px;
+        gap: 12px;
+      }
+    }
+  
+    html { overflow-x: hidden; }
+    img, video, iframe { max-width: 100%; }
+    select { text-overflow: ellipsis; max-width: 100%; }
   </style>
 </head>
 <body>
@@ -1119,12 +1387,14 @@
       navToggle.addEventListener('click', () => {
         navToggle.classList.toggle('open');
         navMenu.classList.toggle('open');
+        document.body.style.overflow = navMenu.classList.contains('open') ? 'hidden' : '';
       });
 
       navLinks.forEach(link => {
         link.addEventListener('click', () => {
           navToggle.classList.remove('open');
           navMenu.classList.remove('open');
+          document.body.style.overflow = '';
         });
       });
 
